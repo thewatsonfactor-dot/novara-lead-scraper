@@ -1,0 +1,28 @@
+{
+  "name": "novara-lead-scraper",
+  "version": "3.0.0",
+  "description": "Novara Build Group \u2014 AI Sales Operating System",
+  "type": "module",
+  "scripts": {
+    "start": "node pipeline.js",
+    "scrape": "node scraper.js",
+    "score": "node scorer.js",
+    "enrich": "node enricher.js",
+    "email": "node outreach.js",
+    "send": "node sender.js",
+    "report": "node pipeline.js --report",
+    "score-only": "node pipeline.js --score-only",
+    "enrich-only": "node pipeline.js --enrich-only",
+    "email-only": "node pipeline.js --email-only",
+    "autosend": "node autosend.js",
+    "variants": "node variant-report.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "axios": "^1.7.2",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.13",
+    "twilio": "^5.2.3"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "testId": "ab-test-1777124173575",
+  "createdAt": "2026-04-25T13:36:13.575Z",
+  "totalProspects": 20,
+  "hooks": [
+    "contractor_problem",
+    "margin_drain",
+    "competitive_threat",
+    "scope_creep"
+  ],
+  "groups": {
+    "contractor_problem": {
+      "hookName": "CONTRACTOR PROBLEM",
+      "count": 5,
+      "leads": [
+        {
+          "place_id": "ChIJu2_LOFO1RIYR9V49QdXgf28",
+          "name": "Bay Property Management Group Austin",
+          "phone": "(726) 888-6950",
+          "market": "Austin",
+          "hookId": "contractor_problem",
+          "hookName": "Contractor Problem",
+          "subject": "Why your best contractors avoid your quick turnovers — and what to do about it",
+          "body": "You know the frustration: the contractors who can actually do quality work won't touch your \"quick turn\" projects because they know the timeline is brutal on their team. So you end up with the bottom-tier vendors who promise speed but deliver chaos.\n\nWe just worked with another Austin PM to flip that dynamic.\n\nInstead of chasing contractors, they set scope + timeline, get fast approvals, and let us handle the vendor coordination. Quality contractors actually *want* to bid because the project is pre-scoped, pre-budgeted, and they know the end date.\n\nSounds like a different problem to have?\n\nHappy to share how we're doing it.\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476\nnovarabuildgroup@gmail.com",
+          "personalization_note": "Using \"Contractor Problem\" angle — Bay Property Management Group Austin portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJrYApUs-1RIYRBYaPOwYXH4M",
+          "name": "Property Management Services LLC",
+          "phone": "(512) 615-2207",
+          "market": "Austin",
+          "hookId": "contractor_problem",
+          "hookName": "Contractor Problem",
+          "subject": "Why your best contractors avoid your quick turnovers — and what to do about it",
+          "body": "You know the frustration: the contractors who can actually do quality work won't touch your \"quick turn\" projects because they know the timeline is brutal on their team. So you end up with the bottom-tier vendors who promise speed but deliver chaos.\n\nWe just worked with another Austin PM to flip that dynamic.\n\nInstead of chasing contractors, they set scope + timeline, get fast approvals, and let us handle the vendor coordination. Quality contractors actually *want* to bid because the project is pre-scoped, pre-budgeted, and they know the end date.\n\nSounds like a different problem to have?\n\nHappy to share how we're doing it.\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476\nnovarabuildgroup@gmail.com",
+          "personalization_note": "Using \"Contractor Problem\" angle — Property Management Services LLC portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJV_BlrwXLRIYRkRk9mF6e-V0",
+          "name": "Stetson Property Management",
+          "phone": "(512) 670-8269",
+          "market": "Austin",
+          "hookId": "contractor_problem",
+          "hookName": "Contractor Problem",
+          "subject": "Why your best contractors avoid your quick turnovers — and what to do about it",
+          "body": "You know the frustration: the contractors who can actually do quality work won't touch your \"quick turn\" projects because they know the timeline is brutal on their team. So you end up with the bottom-tier vendors who promise speed but deliver chaos.\n\nWe just worked with another Austin PM to flip that dynamic.\n\nInstead of chasing contractors, they set scope + timeline, get fast approvals, and let us handle the vendor coordination. Quality contractors actually *want* to bid because the project is pre-scoped, pre-budgeted, and they know the end date.\n\nSounds like a different problem to have?\n\nHappy to share how we're doing it.\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476\nnovarabuildgroup@gmail.com",
+          "personalization_note": "Using \"Contractor Problem\" angle — Stetson Property Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJpYW9b6AuW4YRJfUoOFv2h9c",
+          "name": "Trend Property Management",
+          "phone": "(512) 554-8554",
+          "market": "Austin",
+          "hookId": "contractor_problem",
+          "hookName": "Contractor Problem",
+          "subject": "Why your best contractors avoid your quick turnovers — and what to do about it",
+          "body": "You know the frustration: the contractors who can actually do quality work won't touch your \"quick turn\" projects because they know the timeline is brutal on their team. So you end up with the bottom-tier vendors who promise speed but deliver chaos.\n\nWe just worked with another Austin PM to flip that dynamic.\n\nInstead of chasing contractors, they set scope + timeline, get fast approvals, and let us handle the vendor coordination. Quality contractors actually *want* to bid because the project is pre-scoped, pre-budgeted, and they know the end date.\n\nSounds like a different problem to have?\n\nHappy to share how we're doing it.\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476\nnovarabuildgroup@gmail.com",
+          "personalization_note": "Using \"Contractor Problem\" angle — Trend Property Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJ88-rILEyW4YR7mMzP3icBUo",
+          "name": "AustinVestors Property Management",
+          "phone": "(512) 660-7368",
+          "market": "Austin",
+          "hookId": "contractor_problem",
+          "hookName": "Contractor Problem",
+          "subject": "Why your best contractors avoid your quick turnovers — and what to do about it",
+          "body": "You know the frustration: the contractors who can actually do quality work won't touch your \"quick turn\" projects because they know the timeline is brutal on their team. So you end up with the bottom-tier vendors who promise speed but deliver chaos.\n\nWe just worked with another Austin PM to flip that dynamic.\n\nInstead of chasing contractors, they set scope + timeline, get fast approvals, and let us handle the vendor coordination. Quality contractors actually *want* to bid because the project is pre-scoped, pre-budgeted, and they know the end date.\n\nSounds like a different problem to have?\n\nHappy to share how we're doing it.\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476\nnovarabuildgroup@gmail.com",
+          "personalization_note": "Using \"Contractor Problem\" angle — AustinVestors Property Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        }
+      ]
+    },
+    "margin_drain": {
+      "hookName": "MARGIN DRAIN",
+      "count": 5,
+      "leads": [
+        {
+          "place_id": "ChIJHZhOQnTRRIYRSrWtrPiPFYw",
+          "name": "PURE Property Management of Texas",
+          "phone": "(512) 439-3600",
+          "market": "Austin",
+          "hookId": "margin_drain",
+          "hookName": "Hidden Margin Drain",
+          "subject": "Your 30-day turn is costing you money (and it's fixable)",
+          "body": "Most Austin PMs focus on turn speed. Smart ones focus on turn *cost*.\n\nHere's the math nobody talks about:\n- Each week a unit sits vacant = ~$1,100 lost rent (Austin avg)\n- Each month of slow service = 1-2 emergency repairs during tenancy = $1,200-$3,000 reactive costs\n\nA client managing 200 units calculated this last quarter:\n- 2 extra weeks on turnovers = $220K in lost rent\n- 18 emergency repairs post-occupancy = $12K in reactive costs\n- Total drag = $232K\n\nWe helped them eliminate both by controlling the first 72 hours.\n\nWant to run the numbers for your portfolio?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Hidden Margin Drain\" angle — PURE Property Management of Texas portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJF288A7dLW4YRNfLcM7YVQ7w",
+          "name": "Real Property Management All Connect",
+          "phone": "(512) 806-0606",
+          "market": "Austin",
+          "hookId": "margin_drain",
+          "hookName": "Hidden Margin Drain",
+          "subject": "Your 30-day turn is costing you money (and it's fixable)",
+          "body": "Most Austin PMs focus on turn speed. Smart ones focus on turn *cost*.\n\nHere's the math nobody talks about:\n- Each week a unit sits vacant = ~$1,100 lost rent (Austin avg)\n- Each month of slow service = 1-2 emergency repairs during tenancy = $1,200-$3,000 reactive costs\n\nA client managing 200 units calculated this last quarter:\n- 2 extra weeks on turnovers = $220K in lost rent\n- 18 emergency repairs post-occupancy = $12K in reactive costs\n- Total drag = $232K\n\nWe helped them eliminate both by controlling the first 72 hours.\n\nWant to run the numbers for your portfolio?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Hidden Margin Drain\" angle — Real Property Management All Connect portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJGdnzcoJKW4YRjHw9GLRjFjg",
+          "name": "Crosstown Properties",
+          "phone": "(512) 328-8500",
+          "market": "Austin",
+          "hookId": "margin_drain",
+          "hookName": "Hidden Margin Drain",
+          "subject": "Your 30-day turn is costing you money (and it's fixable)",
+          "body": "Most Austin PMs focus on turn speed. Smart ones focus on turn *cost*.\n\nHere's the math nobody talks about:\n- Each week a unit sits vacant = ~$1,100 lost rent (Austin avg)\n- Each month of slow service = 1-2 emergency repairs during tenancy = $1,200-$3,000 reactive costs\n\nA client managing 200 units calculated this last quarter:\n- 2 extra weeks on turnovers = $220K in lost rent\n- 18 emergency repairs post-occupancy = $12K in reactive costs\n- Total drag = $232K\n\nWe helped them eliminate both by controlling the first 72 hours.\n\nWant to run the numbers for your portfolio?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Hidden Margin Drain\" angle — Crosstown Properties portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJD8Pn_-LKRIYRft-5ZCvEIFg",
+          "name": "Prime Properties - Far West",
+          "phone": "(512) 342-9566",
+          "market": "Austin",
+          "hookId": "margin_drain",
+          "hookName": "Hidden Margin Drain",
+          "subject": "Your 30-day turn is costing you money (and it's fixable)",
+          "body": "Most Austin PMs focus on turn speed. Smart ones focus on turn *cost*.\n\nHere's the math nobody talks about:\n- Each week a unit sits vacant = ~$1,100 lost rent (Austin avg)\n- Each month of slow service = 1-2 emergency repairs during tenancy = $1,200-$3,000 reactive costs\n\nA client managing 200 units calculated this last quarter:\n- 2 extra weeks on turnovers = $220K in lost rent\n- 18 emergency repairs post-occupancy = $12K in reactive costs\n- Total drag = $232K\n\nWe helped them eliminate both by controlling the first 72 hours.\n\nWant to run the numbers for your portfolio?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Hidden Margin Drain\" angle — Prime Properties - Far West portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJ-yQaAYS1RIYR9vQZrbvpQok",
+          "name": "State Street Properties",
+          "phone": "(512) 222-3870",
+          "market": "Austin",
+          "hookId": "margin_drain",
+          "hookName": "Hidden Margin Drain",
+          "subject": "Your 30-day turn is costing you money (and it's fixable)",
+          "body": "Most Austin PMs focus on turn speed. Smart ones focus on turn *cost*.\n\nHere's the math nobody talks about:\n- Each week a unit sits vacant = ~$1,100 lost rent (Austin avg)\n- Each month of slow service = 1-2 emergency repairs during tenancy = $1,200-$3,000 reactive costs\n\nA client managing 200 units calculated this last quarter:\n- 2 extra weeks on turnovers = $220K in lost rent\n- 18 emergency repairs post-occupancy = $12K in reactive costs\n- Total drag = $232K\n\nWe helped them eliminate both by controlling the first 72 hours.\n\nWant to run the numbers for your portfolio?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Hidden Margin Drain\" angle — State Street Properties portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        }
+      ]
+    },
+    "competitive_threat": {
+      "hookName": "COMPETITIVE THREAT",
+      "count": 5,
+      "leads": [
+        {
+          "place_id": "ChIJCb7hxHm1RIYRpEJBoKuEZlo",
+          "name": "Property Management of Texas",
+          "phone": "(512) 476-2673",
+          "market": "Austin",
+          "hookId": "competitive_threat",
+          "hookName": "Competitive Threat",
+          "subject": "Your competitor just cut their turn costs. Here's how.",
+          "body": "Quick question: Are you trying to compete on turn speed right now?\n\nBecause your competitors are. We just worked with another PM to cut their coordination overhead by 60%. They're now turning units 2 weeks faster than they used to — not because their contractors got faster, but because they eliminated the back-and-forth with estimates, approvals, and status updates.\n\nThat margin advantage is real.\n\nWorth a 15-minute conversation to see if we can do the same for you?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Competitive Threat\" angle — Property Management of Texas portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJ50XGLcq1RIYRn3NbAcmf9H8",
+          "name": "Perch Management",
+          "phone": "(512) 779-3046",
+          "market": "Austin",
+          "hookId": "competitive_threat",
+          "hookName": "Competitive Threat",
+          "subject": "Your competitor just cut their turn costs. Here's how.",
+          "body": "Quick question: Are you trying to compete on turn speed right now?\n\nBecause your competitors are. We just worked with another PM to cut their coordination overhead by 60%. They're now turning units 2 weeks faster than they used to — not because their contractors got faster, but because they eliminated the back-and-forth with estimates, approvals, and status updates.\n\nThat margin advantage is real.\n\nWorth a 15-minute conversation to see if we can do the same for you?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Competitive Threat\" angle — Perch Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJ04SvaLi1RIYRMfkAjsZJn7Y",
+          "name": "ATX Association Management",
+          "phone": "(512) 488-1820",
+          "market": "Austin",
+          "hookId": "competitive_threat",
+          "hookName": "Competitive Threat",
+          "subject": "Your competitor just cut their turn costs. Here's how.",
+          "body": "Quick question: Are you trying to compete on turn speed right now?\n\nBecause your competitors are. We just worked with another PM to cut their coordination overhead by 60%. They're now turning units 2 weeks faster than they used to — not because their contractors got faster, but because they eliminated the back-and-forth with estimates, approvals, and status updates.\n\nThat margin advantage is real.\n\nWorth a 15-minute conversation to see if we can do the same for you?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Competitive Threat\" angle — ATX Association Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJmSqGYoKoXIYRY0ytDdgle10",
+          "name": "SMTX Property Management",
+          "phone": "(512) 667-6485",
+          "market": "San Marcos",
+          "hookId": "competitive_threat",
+          "hookName": "Competitive Threat",
+          "subject": "Your competitor just cut their turn costs. Here's how.",
+          "body": "Quick question: Are you trying to compete on turn speed right now?\n\nBecause your competitors are. We just worked with another PM to cut their coordination overhead by 60%. They're now turning units 2 weeks faster than they used to — not because their contractors got faster, but because they eliminated the back-and-forth with estimates, approvals, and status updates.\n\nThat margin advantage is real.\n\nWorth a 15-minute conversation to see if we can do the same for you?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Competitive Threat\" angle — SMTX Property Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJ--ernWeoXIYRht7aiuedTqs",
+          "name": "TX Real Estate Management",
+          "phone": "(512) 787-0333",
+          "market": "San Marcos",
+          "hookId": "competitive_threat",
+          "hookName": "Competitive Threat",
+          "subject": "Your competitor just cut their turn costs. Here's how.",
+          "body": "Quick question: Are you trying to compete on turn speed right now?\n\nBecause your competitors are. We just worked with another PM to cut their coordination overhead by 60%. They're now turning units 2 weeks faster than they used to — not because their contractors got faster, but because they eliminated the back-and-forth with estimates, approvals, and status updates.\n\nThat margin advantage is real.\n\nWorth a 15-minute conversation to see if we can do the same for you?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Competitive Threat\" angle — TX Real Estate Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        }
+      ]
+    },
+    "scope_creep": {
+      "hookName": "SCOPE CREEP",
+      "count": 5,
+      "leads": [
+        {
+          "place_id": "ChIJj2P2OTymXIYRlXlblFXhdj4",
+          "name": "3Z Property Management",
+          "phone": "(512) 566-4200",
+          "market": "San Marcos",
+          "hookId": "scope_creep",
+          "hookName": "Scope Creep Insurance",
+          "subject": "The $15K problem hiding in your scope creep",
+          "body": "Here's what every PM tells me: the unit turn that \"took 3 weeks\" didn't cost 3 weeks. It cost 3 weeks + 12 surprise work orders + $4,200 in scope creep you didn't budget for.\n\nWe've built a system that locks scope, locks budget, locks timeline upfront. If something new pops up, you approve it (or don't), and move on. No ambiguity. No surprises at month-end.\n\nIt sounds simple because it is. But most PMs have never had it.\n\nWant to see how it works?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Scope Creep Insurance\" angle — 3Z Property Management portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJzxqPnEyoXIYRkWl-wu6v0eM",
+          "name": "Planet San Marcos",
+          "phone": "(512) 392-7400",
+          "market": "San Marcos",
+          "hookId": "scope_creep",
+          "hookName": "Scope Creep Insurance",
+          "subject": "The $15K problem hiding in your scope creep",
+          "body": "Here's what every PM tells me: the unit turn that \"took 3 weeks\" didn't cost 3 weeks. It cost 3 weeks + 12 surprise work orders + $4,200 in scope creep you didn't budget for.\n\nWe've built a system that locks scope, locks budget, locks timeline upfront. If something new pops up, you approve it (or don't), and move on. No ambiguity. No surprises at month-end.\n\nIt sounds simple because it is. But most PMs have never had it.\n\nWant to see how it works?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Scope Creep Insurance\" angle — Planet San Marcos portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJ___7M16oXIYRab3Wqwgcx5o",
+          "name": "Investors Property Management - San Marcos",
+          "phone": "(512) 353-3159",
+          "market": "San Marcos",
+          "hookId": "scope_creep",
+          "hookName": "Scope Creep Insurance",
+          "subject": "The $15K problem hiding in your scope creep",
+          "body": "Here's what every PM tells me: the unit turn that \"took 3 weeks\" didn't cost 3 weeks. It cost 3 weeks + 12 surprise work orders + $4,200 in scope creep you didn't budget for.\n\nWe've built a system that locks scope, locks budget, locks timeline upfront. If something new pops up, you approve it (or don't), and move on. No ambiguity. No surprises at month-end.\n\nIt sounds simple because it is. But most PMs have never had it.\n\nWant to see how it works?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Scope Creep Insurance\" angle — Investors Property Management - San Marcos portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJ999NeYKoXIYRUIakGU72iOo",
+          "name": "Barnard Realty Group",
+          "phone": "(512) 396-4580",
+          "market": "San Marcos",
+          "hookId": "scope_creep",
+          "hookName": "Scope Creep Insurance",
+          "subject": "The $15K problem hiding in your scope creep",
+          "body": "Here's what every PM tells me: the unit turn that \"took 3 weeks\" didn't cost 3 weeks. It cost 3 weeks + 12 surprise work orders + $4,200 in scope creep you didn't budget for.\n\nWe've built a system that locks scope, locks budget, locks timeline upfront. If something new pops up, you approve it (or don't), and move on. No ambiguity. No surprises at month-end.\n\nIt sounds simple because it is. But most PMs have never had it.\n\nWant to see how it works?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Scope Creep Insurance\" angle — Barnard Realty Group portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        },
+        {
+          "place_id": "ChIJtURG6F-pXIYRtsFqU1E_C-g",
+          "name": "Asset Management Specialist, Inc.",
+          "phone": "(512) 353-3232",
+          "market": "San Marcos",
+          "hookId": "scope_creep",
+          "hookName": "Scope Creep Insurance",
+          "subject": "The $15K problem hiding in your scope creep",
+          "body": "Here's what every PM tells me: the unit turn that \"took 3 weeks\" didn't cost 3 weeks. It cost 3 weeks + 12 surprise work orders + $4,200 in scope creep you didn't budget for.\n\nWe've built a system that locks scope, locks budget, locks timeline upfront. If something new pops up, you approve it (or don't), and move on. No ambiguity. No surprises at month-end.\n\nIt sounds simple because it is. But most PMs have never had it.\n\nWant to see how it works?\n\n—Daniel Watson\nNovara Build Group LLC\n(210) 810-7476",
+          "personalization_note": "Using \"Scope Creep Insurance\" angle — Asset Management Specialist, Inc. portfolio",
+          "generated_at": "2026-04-25T13:36:13.576Z"
+        }
+      ]
+    }
+  }
+}

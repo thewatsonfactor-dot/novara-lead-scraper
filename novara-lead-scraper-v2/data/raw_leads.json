@@ -1,0 +1,4714 @@
+[
+  {
+    "place_id": "ChIJ75jqNu61RIYRnY6mvKyxyKw",
+    "name": "PROPERTY MANAGEMENT INC - PMI Austin",
+    "address": "824 W 10th St STE 100, Austin, TX 78701, USA",
+    "rating": 4.9,
+    "review_count": 311,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 222-8073",
+    "website": "http://www.pmiaustin.net/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJY10Ry1u1RIYRo3uf6UoWz8s",
+    "name": "1836 Property Management",
+    "address": "2209 S 1st St #104, Austin, TX 78704, USA",
+    "rating": 4.7,
+    "review_count": 1294,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 994-4323",
+    "website": "http://www.1836propertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ1co19dqELooR5keiIiS7x2s",
+    "name": "Good Neighbor Property Management",
+    "address": "2512 S I-35 Frontage Rd Suite 130, Austin, TX 78704, USA",
+    "rating": 5,
+    "review_count": 186,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 200-4437",
+    "website": "https://www.goodneighborpm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJi_olVN7MRIYRw_aFGVhlFQc",
+    "name": "Keyrenter Property Management Austin",
+    "address": "3001 S Lamar Blvd #320, Austin, TX 78704, USA",
+    "rating": 4.7,
+    "review_count": 732,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 596-0055",
+    "website": "https://keyrenteraustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJDTqQGme1RIYR88OEBIhCZFs",
+    "name": "STR Management",
+    "address": "1421 Olander St, Austin, TX 78702, USA",
+    "rating": 4.8,
+    "review_count": 243,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(844) 646-8787",
+    "website": "https://www.strmanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJu2_LOFO1RIYR9V49QdXgf28",
+    "name": "Bay Property Management Group Austin",
+    "address": "702 Rio Grande St STE 307, Austin, TX 78701, USA",
+    "rating": 4.6,
+    "review_count": 428,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(726) 888-6950",
+    "website": "https://texasbmg.com/areas-we-serve/property-management-in-austin-texas/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJCcmTway1RIYR5OCcZsA0tx8",
+    "name": "Evernest Property Management Austin",
+    "address": "Ninth Floor, 801 Barton Springs Rd, Austin, TX 78704, USA",
+    "rating": 4.3,
+    "review_count": 174,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 503-3542",
+    "website": "https://www.austin-property.management/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJHaP5EMwyW4YR5_BCwKTRTGU",
+    "name": "Stone Oak Property Management",
+    "address": "14050 Summit Dr #113b, Austin, TX 78728, USA",
+    "rating": 4.2,
+    "review_count": 256,
+    "types": [
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 617-6766",
+    "website": "https://www.stoneoakmgmt.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJETd2wr5KW4YRxywtncPntIU",
+    "name": "Rollingwood Management, Inc.",
+    "address": "3355 Bee Caves Rd Suite 504, West Lake Hills, TX 78746, USA",
+    "rating": 4.6,
+    "review_count": 205,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 327-4451",
+    "website": "https://rollingwoodmanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJO_BqTNBKW4YRPHZAhyiWJSI",
+    "name": "Tower Property Management",
+    "address": "1801 S MoPac Expy #100, Austin, TX 78746, USA",
+    "rating": 4.3,
+    "review_count": 189,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 535-3700",
+    "website": "https://www.towerprops.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJrYApUs-1RIYRBYaPOwYXH4M",
+    "name": "Property Management Services LLC",
+    "address": "1005 N Congress Ave Ste 925 C21, Austin, TX 78701, USA",
+    "rating": 4.9,
+    "review_count": 9,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 615-2207",
+    "website": "https://www.propertymanagementaustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJS-e7S1WzRIYRIiDoobYa0Ak",
+    "name": "ATX Property Management",
+    "address": "2525 Wallingwood Dr #1500, Austin, TX 78746, USA",
+    "rating": 3.6,
+    "review_count": 79,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 489-0984",
+    "website": "https://www.atxpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJV_BlrwXLRIYRkRk9mF6e-V0",
+    "name": "Stetson Property Management",
+    "address": "211 Round Rock Ave, Round Rock, TX 78664, USA",
+    "rating": 4.3,
+    "review_count": 301,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 670-8269",
+    "website": "http://stetson.management/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJpYW9b6AuW4YRJfUoOFv2h9c",
+    "name": "Trend Property Management",
+    "address": "5114 Balcones Woods Dr Suite 307-156, Austin, TX 78759, USA",
+    "rating": 4.7,
+    "review_count": 69,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 554-8554",
+    "website": "https://www.trendpm.net/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ88-rILEyW4YR7mMzP3icBUo",
+    "name": "AustinVestors Property Management",
+    "address": "3835 Co Rd 175 #340, Leander, TX 78641, USA",
+    "rating": 4.4,
+    "review_count": 731,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 660-7368",
+    "website": "https://www.austinvestorspropertymanagement.com/?UTM_source=GMB_listing&UTM_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJHZhOQnTRRIYRSrWtrPiPFYw",
+    "name": "PURE Property Management of Texas",
+    "address": "2300 Greenhill Dr Ste 250, Round Rock, TX 78664, USA",
+    "rating": 4.8,
+    "review_count": 1660,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 439-3600",
+    "website": "https://tx.purepm.co/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJD9bwvda0RIYROCIXLGx63RU",
+    "name": "PS Property Management Company",
+    "address": "8701 Menchaca Rd #203, Austin, TX 78748, USA",
+    "rating": 4.3,
+    "review_count": 102,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 251-6122",
+    "website": "https://www.psprop.net/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-_TgEPi1RIYR2L2j6YtNAQA",
+    "name": "RISE Association Management Group",
+    "address": "500 W 2nd St Ste 1900A, Austin, TX 78701, USA",
+    "rating": 4.9,
+    "review_count": 88,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 737-2321",
+    "website": "https://riseamg.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ7cn9K2BLW4YRiuzQiLdB9og",
+    "name": "Bella Real Estate Inc",
+    "address": "6108 West U.S. 290, Austin, TX 78735, USA",
+    "rating": 4.4,
+    "review_count": 129,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 693-4772",
+    "website": "http://www.bella4u.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJF288A7dLW4YRNfLcM7YVQ7w",
+    "name": "Real Property Management All Connect",
+    "address": "2500 W William Cannon Dr Bldg 607-C, Austin, TX 78745, USA",
+    "rating": 4.9,
+    "review_count": 54,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "property management company",
+    "phone": "(512) 806-0606",
+    "website": "https://www.rpmallconnect.com/?cid=LSTL_RPM000203&utm_source=gmb&utm_campaign=local&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJtTAY7dY2UI0Rvv89jXJAFng",
+    "name": "Via Luxury Rentals & Property Management",
+    "address": "2002 Riverview St, Austin, TX 78702, USA",
+    "rating": 5,
+    "review_count": 18,
+    "types": [
+      "real_estate_agency",
+      "travel_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "residential property management",
+    "phone": "(512) 900-9747",
+    "website": "https://vialuxuryrentals.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-dAHcZqe1oMRyFbjofYIwyk",
+    "name": "Barclé Group Austin Vacation Rental Management",
+    "address": "48 East Ave Suite #1201, Austin, TX 78701, USA",
+    "rating": 4.5,
+    "review_count": 155,
+    "types": [
+      "real_estate_agency",
+      "travel_agency",
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "residential property management",
+    "phone": "(512) 649-0177",
+    "website": "http://www.barclegroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJGdnzcoJKW4YRjHw9GLRjFjg",
+    "name": "Crosstown Properties",
+    "address": "5450 Bee Caves Rd Suite 5D, Austin, TX 78746, USA",
+    "rating": 4.5,
+    "review_count": 95,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "residential property management",
+    "phone": "(512) 328-8500",
+    "website": "https://www.austinlandlord.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJOVF69wm1RIYR-kDf-id3DAQ",
+    "name": "ECR | Equitable Commercial Realty",
+    "address": "114 W 7th St #1000, Austin, TX 78701, USA",
+    "rating": 4.8,
+    "review_count": 38,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "commercial property management",
+    "phone": "(512) 505-0000",
+    "website": "https://www.ecrtx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJTSCZIiRLW4YRpHt3l9oiZaE",
+    "name": "Austin Tenant Advisors",
+    "address": "1300 Guadalupe St #250, Austin, TX 78701, USA",
+    "rating": 4.9,
+    "review_count": 79,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "commercial property management",
+    "phone": "(512) 861-0525",
+    "website": "https://www.austintenantadvisors.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJQ1UA4mm1RIYRwr-QP7khTl0",
+    "name": "Worth Ross Management Co Inc Austin",
+    "address": "2101 I-35 Suite 127, Austin, TX 78741, USA",
+    "rating": 4.7,
+    "review_count": 87,
+    "types": [
+      "condominium_complex",
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "commercial property management",
+    "phone": "(855) 435-4596",
+    "website": "https://wrmcinc.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJD8Pn_-LKRIYRft-5ZCvEIFg",
+    "name": "Prime Properties - Far West",
+    "address": "7000 N Mopac Expy #200, Austin, TX 78731, USA",
+    "rating": 4.7,
+    "review_count": 219,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "commercial property management",
+    "phone": "(512) 342-9566",
+    "website": "https://www.austinpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJtYjvMB81W4YRfKCEdtI04PQ",
+    "name": "HPI Real Estate Services & Investments",
+    "address": "901 S MoPac Expy Building III, Suite 220, Austin, TX 78746, USA",
+    "rating": 4.6,
+    "review_count": 9,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "commercial property management",
+    "phone": "(512) 835-4455",
+    "website": "https://www.hpitx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJRUxqx3PKRIYR_zmpNNoLKjc",
+    "name": "Rainier Properties",
+    "address": "4505 Duval St, Austin, TX 78751, USA",
+    "rating": 4.6,
+    "review_count": 466,
+    "types": [
+      "condominium_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "apartment property management",
+    "phone": "(512) 451-9855",
+    "website": "http://www.rainieratx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-yQaAYS1RIYR9vQZrbvpQok",
+    "name": "State Street Properties",
+    "address": "3500 Oakmont Blvd #102, Austin, TX 78731, USA",
+    "rating": 4.8,
+    "review_count": 78,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "apartment property management",
+    "phone": "(512) 222-3870",
+    "website": "http://ststreet.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJCb7hxHm1RIYRpEJBoKuEZlo",
+    "name": "Property Management of Texas",
+    "address": "704 W 24th St, Austin, TX 78705, USA",
+    "rating": 2.1,
+    "review_count": 74,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "apartment property management",
+    "phone": "(512) 476-2673",
+    "website": "http://www.pmtaustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJCTcOhInMRIYR67bO1t804gE",
+    "name": "Goodwin & Company",
+    "address": "11950 Jollyville Rd, Austin, TX 78759, USA",
+    "rating": 4.6,
+    "review_count": 5854,
+    "types": [
+      "association_or_organization",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 502-7500",
+    "website": "https://goodwin-co.com/austin-texas-hoa-management/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJw0vivrLLRIYRbXy29zH93bI",
+    "name": "Lifetime HOA Management",
+    "address": "9020 N Capital of Texas Hwy Suite 180, Austin, TX 78759, USA",
+    "rating": 4.8,
+    "review_count": 17,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 631-4977",
+    "website": "https://lifetimehoamanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJD9XozBRNW4YRpaJLSLnkyC0",
+    "name": "Spectrum Association Management",
+    "address": "Barton Springs Building 1, 901 S MoPac Expy Ste 300, Austin, TX 78746, USA",
+    "rating": 4.4,
+    "review_count": 189,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 954-6440",
+    "website": "https://spectrumam.com/texas/austin-hoa-management/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJdyj261DNRIYR7lD2mJhE1T4",
+    "name": "RealManage Austin",
+    "address": "8310 1/2 N Capital of Texas Hwy #330, Austin, TX 78759, USA",
+    "rating": 4.2,
+    "review_count": 427,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(866) 473-2573",
+    "website": "https://realmanage.com/locations/texas/austin/?utm_source=google&utm_medium=gmb&utm_campaign=local-seo&utm_term=austin",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJPTdJ15jRRIYRFYGPfEsnWes",
+    "name": "RowCal",
+    "address": "2600 Mc Hale Ct #100, Austin, TX 78758, USA",
+    "rating": 4,
+    "review_count": 579,
+    "types": [
+      "consultant",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 580-4212",
+    "website": "https://www.rowcal.com/locations/texas/austin/?utm_source=GBP&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJsyrwR3hJW4YRFyMxZnbPRlo",
+    "name": "Community Association Management",
+    "address": "5900 Shepherd Mountain Cove Building 2 Suite #2-275, Austin, TX 78730, USA",
+    "rating": 4.4,
+    "review_count": 43,
+    "types": [
+      "association_or_organization",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 288-2376",
+    "website": "http://camanagers.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ50XGLcq1RIYRn3NbAcmf9H8",
+    "name": "Perch Management",
+    "address": "2235 E 6th St STE 107, Austin, TX 78702, USA",
+    "rating": 4.7,
+    "review_count": 12,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 779-3046",
+    "website": "http://www.perchmanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ04SvaLi1RIYRMfkAjsZJn7Y",
+    "name": "ATX Association Management",
+    "address": "2905 San Gabriel St # 212, Austin, TX 78705, USA",
+    "rating": 5,
+    "review_count": 8,
+    "types": [
+      "association_or_organization",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 488-1820",
+    "website": "https://www.atxassociationmanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJESadLJbLRIYRkllmSZfly9s",
+    "name": "Beck & Company Real Estate Services",
+    "address": "611 S Congress Ave # 510, Austin, TX 78704, USA",
+    "rating": 3.9,
+    "review_count": 86,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 474-1551",
+    "website": "http://www.beckandco.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJkWiebEvFRIYR2c2j84sYaXY",
+    "name": "PS Property Management Company",
+    "address": "1490 Rusk Rd STE 301, Round Rock, TX 78665, USA",
+    "rating": 4.3,
+    "review_count": 237,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 251-6122",
+    "website": "https://www.psprop.net/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ3fWWCNwsW4YREGJEN6KJlRY",
+    "name": "PAMco",
+    "address": "700 Market St, Cedar Park, TX 78613, USA",
+    "rating": 3,
+    "review_count": 231,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 918-8100",
+    "website": "https://www.pamcotx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJZdXAd7hKW4YRnaGP5lQ5N4E",
+    "name": "FirstService Residential Austin",
+    "address": "5316 US-290 Ste. 100, Austin, TX 78735, USA",
+    "rating": 4.5,
+    "review_count": 599,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "HOA management company",
+    "phone": "(512) 266-6771",
+    "website": "https://www.fsresidential.com/texas/offices/austin",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJbTGO3-XMRIYRqdIZsDomz9k",
+    "name": "CLEAR Property Management",
+    "address": "9050 N Capital of Texas Hwy Suite 320, Austin, TX 78759, USA",
+    "rating": 2.6,
+    "review_count": 94,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "multifamily property management",
+    "phone": "(512) 501-3635",
+    "website": "http://www.clearpm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJQ1YzMKUtW4YRz4kD8goYjhk",
+    "name": "Metric Property Management",
+    "address": "6448 E Hwy 290 E. Suite A-112, Austin, TX 78723, USA",
+    "rating": 3,
+    "review_count": 97,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "multifamily property management",
+    "phone": "(512) 817-0390",
+    "website": "http://www.metricpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJl-tu7ObMRIYRFH785y3wnNE",
+    "name": "Neighborhood Realty & Property Management-NRPM",
+    "address": "11917 Oak Knoll Dr # F, Austin, TX 78759, USA",
+    "rating": 4.2,
+    "review_count": 93,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Austin",
+    "query_source": "real estate property management",
+    "phone": "(512) 335-8686",
+    "website": "http://www.nrpmaustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJmSqGYoKoXIYRY0ytDdgle10",
+    "name": "SMTX Property Management",
+    "address": "1920 Corporate Dr #201B, San Marcos, TX 78666, USA",
+    "rating": 4.1,
+    "review_count": 62,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 667-6485",
+    "website": "http://smtxpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ--ernWeoXIYRht7aiuedTqs",
+    "name": "TX Real Estate Management",
+    "address": "2804 Hunter Rd, San Marcos, TX 78666, USA",
+    "rating": 5,
+    "review_count": 17,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 787-0333",
+    "website": "http://txrealestatemanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJj2P2OTymXIYRlXlblFXhdj4",
+    "name": "3Z Property Management",
+    "address": "2706 Hunter Rd, San Marcos, TX 78666, USA",
+    "rating": 4,
+    "review_count": 52,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 566-4200",
+    "website": "http://www.3zmanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJI6O0QmOoXIYRcxWGLDwwvc4",
+    "name": "Pinnacle Properties-BMS",
+    "address": "Office Hours by Appointment Only, 1409 N Bishop St Suite A-1, San Marcos, TX 78666, USA",
+    "rating": 4.7,
+    "review_count": 56,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 754-1227",
+    "website": "http://www.pp-bms.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-02uwWWoXIYRKesxnS0AbUM",
+    "name": "Williamson Management",
+    "address": "100 N Edward Gary St Suite B #115, San Marcos, TX 78666, USA",
+    "rating": 3.4,
+    "review_count": 27,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 392-3600",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJybqxmkuoXIYR1MrqlXzQAd0",
+    "name": "Great Locations Realty",
+    "address": "1503 Aquarena Springs Dr, San Marcos, TX 78666, USA",
+    "rating": 3.1,
+    "review_count": 28,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 878-2233",
+    "website": "http://www.mygreatlocations.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJzxqPnEyoXIYRkWl-wu6v0eM",
+    "name": "Planet San Marcos",
+    "address": "1624 Aquarena Springs Dr, San Marcos, TX 78666, USA",
+    "rating": 3.9,
+    "review_count": 16,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 392-7400",
+    "website": "https://psm1.managebuilding.com/Resident/PublicPages/apartmentsearch.aspx",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ___7M16oXIYRab3Wqwgcx5o",
+    "name": "Investors Property Management - San Marcos",
+    "address": "330 Wonder World Dr STE 101, San Marcos, TX 78666, USA",
+    "rating": 2.8,
+    "review_count": 6,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 353-3159",
+    "website": "http://investorspropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJfyHBiUuoXIYR8m0uVOeFsts",
+    "name": "Vance J. Elliott Realty Group",
+    "address": "1504 Aquarena Springs Dr #204, San Marcos, TX 78666, USA",
+    "rating": 3.4,
+    "review_count": 84,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 353-3002",
+    "website": "http://www.vancejelliottrealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ--ernWeoXIYRDik-4F4QsuA",
+    "name": "Skiles & Associates Real Estate Inc",
+    "address": "100 N Edward Gary St A, San Marcos, TX 78666, USA",
+    "rating": 3.2,
+    "review_count": 112,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 353-3232",
+    "website": "http://www.txams.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ_9gwXqGpXIYROhMLBIxT-qM",
+    "name": "3Z Realty",
+    "address": "2706 Hunter Rd, San Marcos, TX 78666, USA",
+    "rating": 4.6,
+    "review_count": 55,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "general_contractor",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(866) 999-3349",
+    "website": "https://www.3zrealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ999NeYKoXIYRUIakGU72iOo",
+    "name": "Barnard Realty Group",
+    "address": "2209 Old, Old Ranch Rd 12, San Marcos, TX 78666, USA",
+    "rating": 4.2,
+    "review_count": 25,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 396-4580",
+    "website": "https://www.barnardrealtygroup.org/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJqYndjGeoXIYR6sLvI7yE5eg",
+    "name": "Hart Properties",
+    "address": "325 E Hopkins St, San Marcos, TX 78666, USA",
+    "rating": 3.6,
+    "review_count": 22,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 392-2100",
+    "website": "http://www.hart-properties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ999NeYKoXIYRAMoqAMjRFYQ",
+    "name": "McNabb & Co. Real Estate Services",
+    "address": "1920 Corporate Dr B201, San Marcos, TX 78666, USA",
+    "rating": 4.5,
+    "review_count": 40,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 667-9129",
+    "website": "https://www.mcnabbandco.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJtURG6F-pXIYRtsFqU1E_C-g",
+    "name": "Asset Management Specialist, Inc.",
+    "address": "100 N Edward Gary St A, San Marcos, TX 78666, USA",
+    "rating": 4,
+    "review_count": 7,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(512) 353-3232",
+    "website": "http://www.txams.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJG3ac4M2iXIYRnttrD-FLtw0",
+    "name": "Limestone Country Properties, LLC",
+    "address": "378 Hampshire St, New Braunfels, TX 78130, USA",
+    "rating": 3.4,
+    "review_count": 71,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(830) 253-0018",
+    "website": "https://www.limestone-country.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJyUI2QFKTXIYRTBSNPBpHAN4",
+    "name": "CloverLeaf Property Management",
+    "address": "8620 N New Braunfels Ave # 620, San Antonio, TX 78217, USA",
+    "rating": 4.9,
+    "review_count": 558,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(210) 827-7777",
+    "website": "http://www.cloverleafpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ5_sMAfmJXIYRBJ4XZlRqA0Q",
+    "name": "Peace of Mind Property Management",
+    "address": "1102 E Sonterra Blvd Ste. 101, San Antonio, TX 78258, USA",
+    "rating": 4.8,
+    "review_count": 731,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(888) 211-6743",
+    "website": "http://www.peaceofmind.co/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJqYWJQ16oXIYRpJJEolAblew",
+    "name": "Southwest Leasing Solutions",
+    "address": "1205 TX-123 #303, San Marcos, TX 78666, USA",
+    "rating": 2.6,
+    "review_count": 45,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "property management company",
+    "phone": "(979) 595-4876",
+    "website": "http://southwestleasingsolutions.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJj3ptzGuoXIYRUdaqoAoxrq8",
+    "name": "Apartment Pros Apartment Locator - San Marcos | Kyle | Buda",
+    "address": "302 University Dr B, San Marcos, TX 78666, USA",
+    "rating": 4.9,
+    "review_count": 675,
+    "types": [
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "residential property management",
+    "phone": "(512) 917-7833",
+    "website": "http://apartmentprossanmarcos.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJI039jGeoXIYRCeNJFLpGTgw",
+    "name": "Apartments and More - Free Rental Locating Service",
+    "address": "325 E Hopkins St, San Marcos, TX 78666, USA",
+    "rating": 4.2,
+    "review_count": 25,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "residential property management",
+    "phone": "(512) 522-6722",
+    "website": "https://www.apartmentsandmore.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJT8feJDa9XIYRFgTFhnYhn5U",
+    "name": "Red Mansions Realty",
+    "address": "2324 Gruene Lake Dr c, New Braunfels, TX 78130, USA",
+    "rating": 4.8,
+    "review_count": 32,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "commercial property management",
+    "phone": "(830) 643-0536",
+    "website": "http://www.rmrteam.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJTen-ZKdNW4YRMe9gy-G5Yvs",
+    "name": "Texcen Realty (formerly Centex Realty) - Property Management and Sales",
+    "address": "602 W Center St, Kyle, TX 78640, USA",
+    "rating": 4.6,
+    "review_count": 497,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "commercial property management",
+    "phone": "(512) 292-0800",
+    "website": "http://www.texcenrealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJB27O6eWXXIYRz7I-BKawP80",
+    "name": "Edwards Property Management",
+    "address": "1111 N Walnut Ave, New Braunfels, TX 78130, USA",
+    "rating": 3,
+    "review_count": 33,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "commercial property management",
+    "phone": "(830) 515-5101",
+    "website": "https://www.edwardspropertymgmt.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ12qdo1Dj-4IR43sslysvZ8g",
+    "name": "Clear River Real Estate Sales and Management",
+    "address": "2632 Rolling Oaks, San Marcos, TX 78666, USA",
+    "rating": 3.3,
+    "review_count": 4,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "commercial property management",
+    "phone": "(512) 558-2651",
+    "website": "http://www.realtyjams.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJTUln9YKoXIYRO5dgjE4hgy4",
+    "name": "Carson Properties",
+    "address": "407 S Stagecoach Trail Ste 203, San Marcos, TX 78666, USA",
+    "rating": 3,
+    "review_count": 2,
+    "types": [
+      "real_estate_agency",
+      "general_contractor",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "commercial property management",
+    "phone": "(512) 392-3322",
+    "website": "http://www.carsonproperties.net/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJfyHBiUuoXIYRFPAdvGRYF40",
+    "name": "Clark Real Estate Agency and Hot Spots Apartment Locating",
+    "address": "326 N LBJ Dr Suite 199, San Marcos, TX 78666, USA",
+    "rating": 4.8,
+    "review_count": 81,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "apartment property management",
+    "phone": "(512) 805-7768",
+    "website": "http://www.hotspotslocating.com/%20and%20http://www.clarkrealestateagency.com",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJs--kw2uoXIYRZ--vOmzAtEA",
+    "name": "Treehouse",
+    "address": "800 N LBJ Dr, San Marcos, TX 78666, USA",
+    "rating": 3.3,
+    "review_count": 95,
+    "types": [
+      "apartment_complex",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "apartment property management",
+    "phone": "(737) 242-2193",
+    "website": "https://www.treehousesanmarcos.com/?switch_cls[id]=67805&utm_source=gmb&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJC3MJHm2oXIYR2KUDLJNB_hM",
+    "name": "Windmill Townhomes & Duplexes",
+    "address": "109 Windmill Dr A1, San Marcos, TX 78666, USA",
+    "rating": 4.6,
+    "review_count": 25,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "apartment property management",
+    "phone": "(512) 396-4181",
+    "website": "https://www.windmilltownhomes.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ3Vk3ykOpXIYRCzs95kEhD2g",
+    "name": "The View on the Square",
+    "address": "228 S Guadalupe St, San Marcos, TX 78666, USA",
+    "rating": 4.4,
+    "review_count": 455,
+    "types": [
+      "apartment_complex",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "apartment property management",
+    "phone": "(512) 738-8525",
+    "website": "https://theviewonthesquare.com/?utm_source=GBP&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJxTDwH7-pXIYRMYJfCC_w7Cc",
+    "name": "Oaks 35",
+    "address": "1635 Aquarena Springs Dr, San Marcos, TX 78666, USA",
+    "rating": 3.2,
+    "review_count": 40,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "apartment property management",
+    "phone": "(833) 394-6886",
+    "website": "http://oaks35apts.com/?rcstdid=Mg%3D%3D-YRjTEizZPgM%3D&utm_source=googlemybusiness&utm_medium=organic&utm_campaign=gmblisting",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ1QIWjUyoXIYRSWuWPdUeKzU",
+    "name": "Ash Group, LLC",
+    "address": "132 Jackson Ln, San Marcos, TX 78666, USA",
+    "rating": 4,
+    "review_count": 1,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "HOA management company",
+    "phone": "(512) 754-9139",
+    "website": "http://ashgroupproperties.net/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJjfKTOHdiXIYRQHwzsDZhKtI",
+    "name": "Lifetime HOA Management",
+    "address": "18585 Sigma Rd Suite 104, San Antonio, TX 78258, USA",
+    "rating": 4.2,
+    "review_count": 453,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "HOA management company",
+    "phone": "(210) 504-8484",
+    "website": "https://www.lifetimehoamanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ5fZxTtiJXIYRFQXiGg7Qbc8",
+    "name": "HOA Management Services",
+    "address": "227 N Loop 1604 E suite 150, San Antonio, TX 78232, USA",
+    "rating": 3.9,
+    "review_count": 14,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "HOA management company",
+    "phone": "(210) 651-2138",
+    "website": "http://www.hoamanagementsanantonio.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJO4auGimmXIYRJn3rT3X-ovk",
+    "name": "The Damron Group Realtors",
+    "address": "406 Harvey St, San Marcos, TX 78666, USA",
+    "rating": 5,
+    "review_count": 9,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "real estate property management",
+    "phone": "(512) 392-7653",
+    "website": "https://www.thedamrongroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJxdXS72eoXIYRUO5WTXSch-E",
+    "name": "AustinSA Real Estate Services",
+    "address": "314 E Hutchison St, San Marcos, TX 78666, USA",
+    "rating": 4,
+    "review_count": 4,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "real estate property management",
+    "phone": "(512) 805-8226",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ--ernWeoXIYRXSp1UVqpZlo",
+    "name": "TX Real Estate Brokers",
+    "address": "2804 Hunter Rd, San Marcos, TX 78666, USA",
+    "rating": 5,
+    "review_count": 13,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "San Marcos",
+    "query_source": "real estate property management",
+    "phone": "(512) 948-3366",
+    "website": "http://www.txrealestatebrokers.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJvcjwpYxSW4YR1nAyPxXhUOU",
+    "name": "Havenpoint Property Management",
+    "address": "142 Cimarron Park Loop Suite A, Buda, TX 78610, USA",
+    "rating": 4.3,
+    "review_count": 34,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "property management company",
+    "phone": "(512) 618-5870",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJP-yTh3lXW4YR14ormiDYDn4",
+    "name": "Tower Property Management Kyle/Buda",
+    "address": "412 Birch Dr, Kyle, TX 78640, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "property management company",
+    "phone": null,
+    "website": "https://towerprops.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ76s19JFMW4YRnDehcPT8ZuY",
+    "name": "Sienna Properties",
+    "address": "9901 Brodie Ln, Austin, TX 78748, USA",
+    "rating": 3.3,
+    "review_count": 43,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "point_of_interest",
+      "consultant",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "property management company",
+    "phone": "(512) 328-0600",
+    "website": "http://www.siennaproperties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ2RZ8eoEtW4YRQ81JHYiYfSg",
+    "name": "CASA Property Management",
+    "address": "1615 Scottsdale Dr #200a, Cedar Park, TX 78613, USA",
+    "rating": 5,
+    "review_count": 29,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "property management company",
+    "phone": "(512) 335-4554",
+    "website": "https://www.casapropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJg6MqVVVRW4YR9TsZHk4c7AI",
+    "name": "Leuven Group, Llc",
+    "address": "115 Kohlers Crossing Suite 210, Kyle, TX 78640, USA",
+    "rating": 2,
+    "review_count": 4,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "property management company",
+    "phone": "(512) 504-3123",
+    "website": "http://www.leuvengroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJV9kvpmXbFoYRci9FVGj6f-c",
+    "name": "Inspira Property Management",
+    "address": "10413 Bilbrook Pl, Austin, TX 78748, USA",
+    "rating": 4.1,
+    "review_count": 9,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "residential property management",
+    "phone": "(512) 650-7335",
+    "website": "https://www.inspirapm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ1ZTmV6I3W4YRwD14opDD1N0",
+    "name": "Property Management Company",
+    "address": "3310 San Benito Ct, Austin, TX 78738, USA",
+    "rating": 5,
+    "review_count": 3,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "commercial property management",
+    "phone": "(512) 222-8073",
+    "website": "https://propertyinaustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ34YPbse0RIYRAOSfqIeIIlk",
+    "name": "KPG Commercial",
+    "address": "115 Wild Basin Road South Ste. 210, Austin, TX 78704, USA",
+    "rating": 5,
+    "review_count": 2,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "commercial property management",
+    "phone": "(512) 441-1062",
+    "website": "http://www.kpgcommercial.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJRbep5ARUW4YRKi8AraJpqjY",
+    "name": "Saddle Creek",
+    "address": "21393 I-35, Kyle, TX 78640, USA",
+    "rating": 3.7,
+    "review_count": 39,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(855) 770-5876",
+    "website": "http://www.saddlecreekkyle.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJcy3dy4RTW4YR6EiENdMk_0I",
+    "name": "The Chloe",
+    "address": "3400 Kyle Crossing, Kyle, TX 78640, USA",
+    "rating": 4.8,
+    "review_count": 142,
+    "types": [
+      "apartment_complex",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(737) 387-4841",
+    "website": "https://thechloekyle.com/?utm_source=gmb&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJUdYoZCdRW4YRVp_hfmo5KAQ",
+    "name": "Estates at Plum Creek",
+    "address": "151 Rikardson, Kyle, TX 78640, USA",
+    "rating": 4.4,
+    "review_count": 117,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(512) 768-8164",
+    "website": "http://www.estatesplumcreek.com/?utm_knock=gmb",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJJbCobX5RW4YR2Q3j5AiEf7M",
+    "name": "Ariza Plum Creek Apartments",
+    "address": "4700 Cromwell Dr, Kyle, TX 78640, USA",
+    "rating": 4.7,
+    "review_count": 539,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(512) 268-9087",
+    "website": "https://www.arizaplumcreekapthome.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJR3iNMiJRW4YRp44-BsHx2L4",
+    "name": "The Brick and Mortar District Apartments",
+    "address": "3875 Burnham, Kyle, TX 78640, USA",
+    "rating": 4.1,
+    "review_count": 74,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(737) 213-1189",
+    "website": "http://thebrickandmortarapts.com/?rcstdid=Mg%3D%3D-YRjTEizZPgM%3D&utm_source=googlemybusiness&utm_medium=organic&utm_campaign=gmblisting",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJNXjdS1VRW4YReJ4nR2W40hU",
+    "name": "Preserve at Plum Creek",
+    "address": "5020 Cromwell Dr, Kyle, TX 78640, USA",
+    "rating": 4.2,
+    "review_count": 124,
+    "types": [
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(512) 268-5483",
+    "website": "https://www.preserveplumcreek.com/#hero",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJpeQtr41RW4YRxJPxhBs6l10",
+    "name": "Sage Plum Creek",
+    "address": "1075 Vaughn, Kyle, TX 78640, USA",
+    "rating": 4.8,
+    "review_count": 141,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(737) 250-8671",
+    "website": "https://sageplumcreek.com/?utm_source=google-listing-mybusiness&utm_medium=referral&utm_content=location&hyly_method=w&hyly_channel=pr",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ15KX-hdTW4YRHbAyK95_vLI",
+    "name": "Cromwell at Plum Creek",
+    "address": "1050 Wittenburg, Kyle, TX 78640, USA",
+    "rating": 4.6,
+    "review_count": 219,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(512) 504-1050",
+    "website": "https://www.cromwellatplumcreek.com/?rcstdid=Mg%3D%3D-YRjTEizZPgM%3D&utm_source=gmb&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ4f91KSBUW4YRLwBAOXGXNUg",
+    "name": "Oaks of Kyle Apartments",
+    "address": "200 Philomena Dr. Apt. 3307, Kyle, TX 78640, USA",
+    "rating": 4.1,
+    "review_count": 105,
+    "types": [
+      "apartment_complex",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(512) 540-3643",
+    "website": "https://home.securityproperties.com/oaksofkyle/?utm_source=GBP",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJEbLgE1dRW4YRCYe5dyxFHw0",
+    "name": "The Green at Plum Creek",
+    "address": "4300 Cromwell Dr, Kyle, TX 78640, USA",
+    "rating": 4.4,
+    "review_count": 132,
+    "types": [
+      "apartment_building",
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(512) 394-3441",
+    "website": "https://www.thegreenatplumcreek.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJneN82lVRW4YRGUBEKbZMsKE",
+    "name": "Ventana at Plum Creek",
+    "address": "4624 Cromwell Dr, Kyle, TX 78640, USA",
+    "rating": 4.3,
+    "review_count": 148,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(888) 612-3765",
+    "website": "https://www.liveventanaplumcreektx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJOwaHv9hTW4YRLzup4XwA9XQ",
+    "name": "Arden at Kohlers Crossing",
+    "address": "19500 I-35, Kyle, TX 78640, USA",
+    "rating": 4.4,
+    "review_count": 81,
+    "types": [
+      "apartment_building",
+      "real_estate_agency",
+      "travel_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(512) 256-4823",
+    "website": "https://ardenatkohlerscrossing.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ6TOARcpRW4YRt-6BCTXSS2s",
+    "name": "1880 at Plum Creek",
+    "address": "106b Pinnacle Ln, Kyle, TX 78640, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "housing_complex",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "apartment property management",
+    "phone": "(737) 530-2261",
+    "website": "https://www.1880atplumcreek.com/?utm_knock=g",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJpYH1jVlRW4YRpRl8Bb9mfoU",
+    "name": "Plum Creek Marketing Office",
+    "address": "4100 Everett St #140, Kyle, TX 78640, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "HOA management company",
+    "phone": "(512) 262-1140",
+    "website": "http://plumcreektxhoa.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJk_7u67RWW4YRK22NXyVR1H4",
+    "name": "Plum Creek Homeowners Association",
+    "address": "115 Kohlers Crossing #340, Kyle, TX 78640, USA",
+    "rating": 1.6,
+    "review_count": 5,
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "HOA management company",
+    "phone": "(512) 262-1140",
+    "website": "http://www.plumcreekhoatx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJt0vwjH9TW4YRroVQ9lAIObQ",
+    "name": "Shadow Creek HOA Office",
+    "address": "688 Spanish Trails Blvd, Buda, TX 78610, USA",
+    "rating": 2.3,
+    "review_count": 6,
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "HOA management company",
+    "phone": null,
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ7wr9CC3KRIYRK9Gru-0u2mU",
+    "name": "Buena Vista Properties",
+    "address": "792 Cherrystone Loop, Buda, TX 78610, USA",
+    "rating": 3.7,
+    "review_count": 6,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "multifamily property management",
+    "phone": "(512) 906-2717",
+    "website": "https://www.buenavistaproperties.net/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJHc3kIxErRYYR_i_DMWj0HBc",
+    "name": "Colonial Property Management Austin",
+    "address": "1111 I 35 N Frontage Rd # 102, Round Rock, TX 78664, USA",
+    "rating": 5,
+    "review_count": 19,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "multifamily property management",
+    "phone": "(512) 688-8848",
+    "website": "https://www.colonialrepm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJq82pPJlWW4YR7BAGHDlDlXc",
+    "name": "Elite Realty Advisors",
+    "address": "401 W Center St UNIT B, Kyle, TX 78640, USA",
+    "rating": 5,
+    "review_count": 33,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "real estate property management",
+    "phone": "(512) 787-5968",
+    "website": "http://www.eliterealtyadvisor.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJQbWxM1BTW4YRvpojpmuXkA4",
+    "name": "Michael Martin - RE/MAX Fine Properties",
+    "address": "22510 I-35 Suite 107, Kyle, TX 78640, USA",
+    "rating": 5,
+    "review_count": 13,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Kyle",
+    "query_source": "real estate property management",
+    "phone": "(512) 820-5808",
+    "website": "https://michael-martin1.remax.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJUQmKAhozW4YRbSLFSRTQOdg",
+    "name": "Real Property Management Instant Equity",
+    "address": "13785 Research Blvd Suite 125, Austin, TX 78750, USA",
+    "rating": 5,
+    "review_count": 23,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "residential property management",
+    "phone": "(737) 701-6618",
+    "website": "https://www.rpminstantequityaustin.com/?cid=LSTL_RPM000203&utm_source=gmb&utm_campaign=local&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJh9Pz4F61RIYR6sU7ZDpbziI",
+    "name": "All County Capital Property Management",
+    "address": "4300 S Congress Ave # 208, Austin, TX 78745, USA",
+    "rating": 4.1,
+    "review_count": 120,
+    "types": [
+      "finance",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "residential property management",
+    "phone": "(512) 668-6100",
+    "website": "https://www.allcountycapital.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJx42dAflRW4YRRM9SwGwg8JQ",
+    "name": "Star Tex Real Estate",
+    "address": "251 Farm to Market 1626 #2a, Buda, TX 78610, USA",
+    "rating": 4,
+    "review_count": 6,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(512) 312-1150",
+    "website": "http://www.startexrealestate.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJobaVI0RSW4YR4X8fTNBcTEw",
+    "name": "Realty ONE Group Prosper",
+    "address": "217 Railroad St, Buda, TX 78610, USA",
+    "rating": 4.9,
+    "review_count": 98,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(512) 523-5663",
+    "website": "https://www.realtyonegroupprosper.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJXZYs1LhLW4YR0YDZ_g9YBvM",
+    "name": "Captex Property Management",
+    "address": "4515 Menchaca Rd #100, Austin, TX 78745, USA",
+    "rating": 4.1,
+    "review_count": 13,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(512) 444-1300",
+    "website": "https://www.austinpropertymanagementtx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJwzrpu79LW4YREAaQ71-yuf8",
+    "name": "Cushman & Wakefield Property Management",
+    "address": "3755 S Capital of Texas Hwy #245, Austin, TX 78704, USA",
+    "rating": 1.7,
+    "review_count": 21,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(737) 220-2660",
+    "website": "https://www.cushwakeliving.com/contact?utm_source=google&utm_medium=organic&utm_campaign=gmb_uberall_USA098",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJY0j6LfVPW4YRfsl6g0q6WB8",
+    "name": "Chris Duval realtor with Local Choice Group Realty, Real Estate Agent in Buda, Texas and Kyle, Texas",
+    "address": "304 Appleton Ct, Buda, TX 78610, USA",
+    "rating": 5,
+    "review_count": 18,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "consultant",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(512) 589-2979",
+    "website": "https://chrisduvalrealtor.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ09khx5PLRIYRkEbTyO2zcZk",
+    "name": "Commercial Industrial Properties - CIP",
+    "address": "9130 Jollyville Rd Suite 300, Austin, TX 78759, USA",
+    "rating": 4.3,
+    "review_count": 11,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(512) 682-1000",
+    "website": "https://www.ciptexas.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJmU4buVZRW4YREP5Ba53-Bk8",
+    "name": "Lacey Oak Realty",
+    "address": "2121 Cole Springs Rd, Buda, TX 78610, USA",
+    "rating": 5,
+    "review_count": 5,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(512) 574-6216",
+    "website": "https://www.laceyoakrealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ6w5D-D-1RIYRebGotbOwXxs",
+    "name": "Z3 Real Estate Inc. formerly Latipac Property Management, Inc.",
+    "address": "301 Camp Craft Rd Suite 100, Austin, TX 78746, USA",
+    "rating": 4.4,
+    "review_count": 12,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "commercial property management",
+    "phone": "(512) 633-2825",
+    "website": "http://www.z3realestate.us/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ71Lk4Z5TW4YRxhaQQPfpgBU",
+    "name": "Luxe of Buda",
+    "address": "1664 Hillside Terrace, Buda, TX 78610, USA",
+    "rating": 4.5,
+    "review_count": 136,
+    "types": [
+      "apartment_complex",
+      "condominium_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(737) 266-2617",
+    "website": "https://www.luxebuda.com/?switch_cls[id]=96190&utm_source=google%20-%20entrataseo&utm_medium=organic&utm_campaign=gmb&utm_content=website%20click",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ89qS5KBTW4YRdO5Xi43tmeQ",
+    "name": "Junewood",
+    "address": "1431 Fire Cracker Dr, Buda, TX 78610, USA",
+    "rating": 4.8,
+    "review_count": 65,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(737) 387-5491",
+    "website": "https://www.junewoodbuda.com/?utm_knock=gmb",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ01K9irVMW4YR-G_TtNJEHok",
+    "name": "Properties 500",
+    "address": "285 Orchard Hill Trail, Buda, TX 78610, USA",
+    "rating": 3,
+    "review_count": 4,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(512) 775-9312",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ1yrMWwtTW4YRcAIwU-AkQvc",
+    "name": "Prose Buda",
+    "address": "1518 FM2001, Buda, TX 78610, USA",
+    "rating": 4.3,
+    "review_count": 135,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(737) 325-0319",
+    "website": "https://prosebuda.com/?utm_knock=gmb",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJY2T055tTW4YRkKhwo5oM_fQ",
+    "name": "Covey Homes Harvest Meadows - Homes for Rent",
+    "address": "150 Harvest Meadows Rd Unit E, Buda, TX 78610, USA",
+    "rating": 3.9,
+    "review_count": 58,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(737) 327-4517",
+    "website": "https://coveyhomesbymore.com/neighborhood/harvest-meadows/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJR9k54lFTW4YRNgPfIGDiDQE",
+    "name": "Mansions of Buda",
+    "address": "476 Suffield Dr, Buda, TX 78610, USA",
+    "rating": 4.7,
+    "review_count": 195,
+    "types": [
+      "apartment_complex",
+      "condominium_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(512) 503-4349",
+    "website": "https://www.mansionsbuda.com/?switch_cls[id]=96190&utm_source=google%20-%20entrataseo&utm_medium=organic&utm_campaign=gmb&utm_content=website%20click",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJMZwtUu5SW4YRzwn4MZTB8Fc",
+    "name": "Springs at Sunfield",
+    "address": "1165 Fire Cracker Dr, Buda, TX 78610, USA",
+    "rating": 4.6,
+    "review_count": 152,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(512) 882-2248",
+    "website": "https://www.springsapartments.com/apartments/tx/buda/springs-at-sunfield/?utm_source=google&utm_medium=gmb&utm_campaign=sunfield&utm_content=visit_website_button",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJOYU7ajFTW4YRFONQoQ3j34o",
+    "name": "Ryze at Sunfield",
+    "address": "2825 Main St, Buda, TX 78610, USA",
+    "rating": 4.3,
+    "review_count": 56,
+    "types": [
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(512) 357-7656",
+    "website": "https://www.ryzeatsunfield.com/?utm_knock=g",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJHYO6t2pTW4YR6qSL83mNpNo",
+    "name": "Emerson at Buda",
+    "address": "950 FM2001, Buda, TX 78610, USA",
+    "rating": 4,
+    "review_count": 187,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "apartment property management",
+    "phone": "(737) 520-3117",
+    "website": "https://www.emersonbuda.com/?utm_knock=g",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJNeo9Ex9LW4YRoWFwP5Qo0EU",
+    "name": "Lighthouse Management Services LLC",
+    "address": "4515 Menchaca Rd #100, Austin, TX 78745, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "condominium_complex",
+      "association_or_organization",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "HOA management company",
+    "phone": "(512) 444-2363",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJkxE-YgdTW4YRQaj5X_P6A90",
+    "name": "Land Up Realty and Investments",
+    "address": "750 FM2001, Buda, TX 78610, USA",
+    "rating": 5,
+    "review_count": 127,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "real estate property management",
+    "phone": "(512) 856-6653",
+    "website": "https://landuptexas.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJb8v5cRJTW4YRpzcCsMrYpdc",
+    "name": "Misty Wilson, REALTOR",
+    "address": "305 Railroad St, Buda, TX 78610, USA",
+    "rating": 5,
+    "review_count": 8,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "real estate property management",
+    "phone": "(512) 905-2796",
+    "website": "https://mistywilson.myrealtyonegroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJQcjsVkJSW4YRd9eWcHhlL1A",
+    "name": "Laura O'Brien, Realtor - Buda, Texas",
+    "address": "217 Railroad St, Buda, TX 78610, USA",
+    "rating": 4.9,
+    "review_count": 52,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "real estate property management",
+    "phone": "(512) 633-5046",
+    "website": "https://lauraobrien.modernrootsrealtygroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJO9PDr75TW4YRJKVM8tr85Yw",
+    "name": "Aston & Associates, Real Estate Consultants",
+    "address": "668 Main St, Buda, TX 78610, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "real estate property management",
+    "phone": "(512) 295-7653",
+    "website": "http://www.astonandassociates.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJE_AhvlNJW4YRurIviCaYMOM",
+    "name": "Hendricks Real Estate",
+    "address": "1901 Matthews Ln, Austin, TX 78745, USA",
+    "rating": 3.6,
+    "review_count": 106,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "real estate property management",
+    "phone": "(512) 201-4350",
+    "website": "http://www.512re.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ25Cp2JRTW4YRF8vCiJVvL4Y",
+    "name": "Karlyn Ellis, Broker | Prosper Properties Realty Group | Buda, TX",
+    "address": "217 Railroad St, Buda, TX 78610, USA",
+    "rating": 4.8,
+    "review_count": 16,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "real estate property management",
+    "phone": "(737) 443-9227",
+    "website": "http://www.prosperprops.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJO_BqTNBKW4YRD9EGxZvTayw",
+    "name": "Crider Realty",
+    "address": "657 Woodbrook Tr, Buda, TX 78610, USA",
+    "rating": 4.8,
+    "review_count": 52,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Buda",
+    "query_source": "real estate property management",
+    "phone": "(512) 402-2912",
+    "website": "http://www.criderrealtytx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJD4qXtWm9XIYRNaIVeacgPc0",
+    "name": "Property Professionals, Inc.",
+    "address": "373 S Seguin Ave, New Braunfels, TX 78130, USA",
+    "rating": 3.8,
+    "review_count": 145,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 625-8065",
+    "website": "http://www.propertynb.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJhX7U2KCXXIYRrI-zophdqag",
+    "name": "Grand Welcome New Braunfels Vacation Rental Management",
+    "address": "457 Landa St STE A-30, New Braunfels, TX 78130, USA",
+    "rating": 5,
+    "review_count": 8,
+    "types": [
+      "real_estate_agency",
+      "travel_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 626-9422",
+    "website": "https://www.newbraunfelshost.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJg9DBoJ69XIYRnFOVSHXjGQE",
+    "name": "Barclé Group New Braunfels Vacation Rental Management",
+    "address": "371 W Lincoln St, New Braunfels, TX 78130, USA",
+    "rating": 5,
+    "review_count": 62,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "travel_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(512) 649-0177",
+    "website": "https://barclegroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJkccZbzi9XIYRplibBp6rmpc",
+    "name": "Reliance PMPros",
+    "address": "111 W San Antonio St #150, New Braunfels, TX 78130, USA",
+    "rating": 3.7,
+    "review_count": 21,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 627-7368",
+    "website": "http://www.reliancepmpros.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-RBXDV29XIYRpoA1jpjm3fM",
+    "name": "MIDCITI Property Management",
+    "address": "1067 FM306 # 501, New Braunfels, TX 78130, USA",
+    "rating": 4.8,
+    "review_count": 16,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 312-0313",
+    "website": "https://midcitipm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJF8swwWaoXIYROp66GNY3n7A",
+    "name": "Real Property Management Alamo - New Braunfels",
+    "address": "352 Landa St, New Braunfels, TX 78130, USA",
+    "rating": 4,
+    "review_count": 2,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(512) 298-4911",
+    "website": "https://www.rpmalamo.com/?cid=LSTL_RPM000203&utm_source=gmb&utm_campaign=local&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJvW4HqBWTXIYRBmmcOs9PHfM",
+    "name": "River Tree Property Management",
+    "address": "19315 FM 2252 #309, Garden Ridge, TX 78266, USA",
+    "rating": 4.7,
+    "review_count": 29,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(210) 517-2617",
+    "website": "http://www.rivertreepm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ__8j2dmXXIYRfz205b1KL4A",
+    "name": "Steps Realty,LLC",
+    "address": "1607 Spur St, New Braunfels, TX 78130, USA",
+    "rating": 5,
+    "review_count": 7,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(210) 632-1661",
+    "website": "http://www.stepsrealtyteam.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJaWdJwbObXIYRI6jN68WRHJI",
+    "name": "The Neighborhood Company",
+    "address": "1118 Vintage Way, New Braunfels, TX 78132, USA",
+    "rating": 3.5,
+    "review_count": 71,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 264-2454",
+    "website": "http://www.neighborhoodco.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJsbXRDSG9XIYRJ6g5_KyZJRo",
+    "name": "Lokal Property Management",
+    "address": "453 W San Antonio St, New Braunfels, TX 78130, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 308-8845",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJGb_tyQKfXIYRev3uZ_ZKz2A",
+    "name": "Amz Realty PM",
+    "address": "244 FM306 Suite 120 Unit 631, New Braunfels, TX 78130, USA",
+    "rating": 4.4,
+    "review_count": 19,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(210) 500-8885",
+    "website": "https://amzrealtypm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJwc616eWXXIYRnDKT_bwJBOo",
+    "name": "D. Lee Edwards Realty, Inc.",
+    "address": "1111 N Walnut Ave, New Braunfels, TX 78130, USA",
+    "rating": 4,
+    "review_count": 20,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 620-7653",
+    "website": "https://www.dleeedwardsrealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJSdFaF4thXIYRcCXyY3_o8XA",
+    "name": "RentWerx Property Management",
+    "address": "3002 Napier Pk Suite 101, San Antonio, TX 78231, USA",
+    "rating": 4.7,
+    "review_count": 3223,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(210) 497-8686",
+    "website": "https://www.rentwerx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJIbaLf_WXXIYRJYqOAITtE4Q",
+    "name": "Marshall Reddick Real Estate",
+    "address": "660 S Walnut Ave, New Braunfels, TX 78130, USA",
+    "rating": 3.6,
+    "review_count": 47,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "finance",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(830) 219-2826",
+    "website": "http://www.marshallreddick.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJQaxFVP29XIYRTZA3b6uT1DI",
+    "name": "MAG Property Management",
+    "address": "494 S Seguin Ave #201, New Braunfels, TX 78130, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "property management company",
+    "phone": "(210) 209-8161",
+    "website": "https://magrealestatetx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJHwM6p9y9XIYR2T7e3IBjtDE",
+    "name": "Big Chief Vacation Properties",
+    "address": "133 Landa St, New Braunfels, TX 78130, USA",
+    "rating": 4.4,
+    "review_count": 55,
+    "types": [
+      "real_estate_agency",
+      "travel_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "residential property management",
+    "phone": "(830) 358-7458",
+    "website": "https://newbraunfelsvacationrentals.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJeVVuK5O9XIYRi6cf4rI69Pk",
+    "name": "Emerald Haus Group",
+    "address": "453 W San Antonio St, New Braunfels, TX 78130, USA",
+    "rating": 4.9,
+    "review_count": 107,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "consultant",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "residential property management",
+    "phone": "(512) 995-5555",
+    "website": "https://emeraldhausgroup.com/?utm_source=gbp&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJXa1PwNS9XIYRG1AiuPvUyIE",
+    "name": "Aviam Corporate Housing",
+    "address": "195 S Academy Ave, New Braunfels, TX 78130, USA",
+    "rating": 3.7,
+    "review_count": 3,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "residential property management",
+    "phone": "(830) 624-0124",
+    "website": "http://www.aviam.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJgaVnXeiXXIYR5seGrblO_Hw",
+    "name": "Legacy Commercial Real Estate",
+    "address": "2021 TX-46 #101, New Braunfels, TX 78132, USA",
+    "rating": 5,
+    "review_count": 1,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "commercial property management",
+    "phone": "(830) 625-6400",
+    "website": "http://www.legacycommercialre.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ2davKs-8XIYRLMB0OFCFDFg",
+    "name": "CORE35 REALTY",
+    "address": "421A S Seguin Ave, New Braunfels, TX 78130, USA",
+    "rating": 4,
+    "review_count": 5,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "commercial property management",
+    "phone": "(830) 542-9353",
+    "website": "http://core35realty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJjygWPGe9XIYR7f4KNxowMtY",
+    "name": "Keller Williams Heritage",
+    "address": "453 W San Antonio St, New Braunfels, TX 78130, USA",
+    "rating": 4.9,
+    "review_count": 91,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "commercial property management",
+    "phone": "(830) 624-2400",
+    "website": "https://www.kwnewbraunfels.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJY26L3sS9XIYRc5UqWkXvgfg",
+    "name": "W.C. Miller Properties",
+    "address": "302 W Cross St, New Braunfels, TX 78130, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "commercial property management",
+    "phone": "(830) 387-6013",
+    "website": "https://wcmillerproperties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ11MbOfe9XIYRnFZUk9U7G8M",
+    "name": "Prose Evergreen",
+    "address": "216 S Kowald Ln, New Braunfels, TX 78130, USA",
+    "rating": 4.8,
+    "review_count": 46,
+    "types": [
+      "real_estate_agency",
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "apartment property management",
+    "phone": "(830) 251-6539",
+    "website": "https://proseevergreen.com/?utm_source=obl&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJq1a09KuXXIYRUb3QmzBBBMo",
+    "name": "Solstice Springs",
+    "address": "2997 Rosenholz St, New Braunfels, TX 78130, USA",
+    "rating": 4.6,
+    "review_count": 10,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "apartment property management",
+    "phone": "(830) 214-1799",
+    "website": "https://www.livesolsticesprings.com/?switch_cls[id]=39050",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJBwWKlw6hXIYR3TfP5ZJcvCA",
+    "name": "Zip Management Group",
+    "address": "7940 FM306 Suite 2, New Braunfels, TX 78132, USA",
+    "rating": 5,
+    "review_count": 4,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "apartment property management",
+    "phone": "(210) 564-7368",
+    "website": "https://zipmgroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJD_OUB9eiXIYReHLkRqQXAi0",
+    "name": "Lakeview Villas",
+    "address": "2090 Sundance Parkway, New Braunfels, TX 78130, USA",
+    "rating": 4.4,
+    "review_count": 194,
+    "types": [
+      "real_estate_agency",
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "apartment property management",
+    "phone": "(830) 310-7628",
+    "website": "https://lakeviewvillasapartments.com/?switch_cls[id]=97097&utm_source=gmb&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJN894-cujXIYRvQcVeON-8Ew",
+    "name": "Collection at Gruene",
+    "address": "2504 Compose Dr, New Braunfels, TX 78130, USA",
+    "rating": 4.3,
+    "review_count": 41,
+    "types": [
+      "real_estate_agency",
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "apartment property management",
+    "phone": "(830) 321-7942",
+    "website": "https://www.collectiongruene.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJf3UYYai9XIYRxm0GNNlq8Rk",
+    "name": "Grace Meadows",
+    "address": "1216 Grace Pk Rd, New Braunfels, TX 78130, USA",
+    "rating": 4.7,
+    "review_count": 15,
+    "types": [
+      "housing_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "apartment property management",
+    "phone": "(830) 483-8230",
+    "website": "https://grace-meadows.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJXba653CXXIYR2jL4HYQLlGs",
+    "name": "Silver Oaks Villas",
+    "address": "264 Loma Vista St, New Braunfels, TX 78130, USA",
+    "rating": 4.9,
+    "review_count": 51,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "apartment property management",
+    "phone": "(877) 455-3225",
+    "website": "https://www.silveroaksvillas.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJReKd-dejXIYRWjCNUYlUH6A",
+    "name": "Aquity Management Group",
+    "address": "805 E Court St #100, Seguin, TX 78155, USA",
+    "rating": 3.3,
+    "review_count": 20,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "HOA management company",
+    "phone": "(830) 719-4264",
+    "website": "http://www.aquitymanagementgroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJb8Htva69XIYRIkQ0D-SmmSE",
+    "name": "Southbank Owners Association",
+    "address": "222 Southbank Blvd, New Braunfels, TX 78130, USA",
+    "rating": 4.7,
+    "review_count": 13,
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "HOA management company",
+    "phone": "(830) 629-4212",
+    "website": "https://southbanknb.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJFXchg-aXXIYR1EpV8AZs5_k",
+    "name": "Patton Association Management",
+    "address": "1902 E Common St, New Braunfels, TX 78130, USA",
+    "rating": 1.3,
+    "review_count": 9,
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "HOA management company",
+    "phone": "(830) 627-9101",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJueVuqGSlXIYRZ9msGbmAUFI",
+    "name": "AEF Property Management LLC",
+    "address": "566 Rolling Ridge, New Braunfels, TX 78130, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "HOA management company",
+    "phone": "(830) 624-6309",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJA7hLyy6iXIYREGrFU3C8xlM",
+    "name": "NB River Chase",
+    "address": "436 River Chase Way, New Braunfels, TX 78132, USA",
+    "rating": 4.7,
+    "review_count": 67,
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "HOA management company",
+    "phone": "(830) 964-2197",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ_zYs40q7XIYRB19G1h_JW7Y",
+    "name": "Avery Park HOA",
+    "address": "844 Avery Pkwy, New Braunfels, TX 78130, USA",
+    "rating": 5,
+    "review_count": 1,
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "HOA management company",
+    "phone": null,
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJGad-e9GiXIYR_FUsfxZKh4E",
+    "name": "Team Housing Solutions",
+    "address": "707 Landa St STE A, New Braunfels, TX 78130, USA",
+    "rating": 3.8,
+    "review_count": 24,
+    "types": [
+      "corporate_office",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "multifamily property management",
+    "phone": "(830) 609-8855",
+    "website": "https://www.teamhousing.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ_WJ-E-OSXIYRMapqt_8S_7s",
+    "name": "Global Realty Group, LLC",
+    "address": "109 S Main St, Cibolo, TX 78108, USA",
+    "rating": 4.8,
+    "review_count": 480,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "multifamily property management",
+    "phone": "(210) 566-4000",
+    "website": "http://www.grgsa.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJZRXQPWe9XIYRE3EpZGO5hKc",
+    "name": "The Smartt Team - Keller Williams Heritage Realty",
+    "address": "888 Landa St, New Braunfels, TX 78130, USA",
+    "rating": 5,
+    "review_count": 138,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "consultant",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "real estate property management",
+    "phone": "(830) 358-6655",
+    "website": "http://www.thesmarttteam.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ0wAp8rm9XIYRy5ypQAlyojc",
+    "name": "Tyler Green Property Group",
+    "address": "373 S Seguin Ave, New Braunfels, TX 78130, USA",
+    "rating": 4.4,
+    "review_count": 8,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "New Braunfels",
+    "query_source": "real estate property management",
+    "phone": "(210) 885-7189",
+    "website": "http://www.tylergreenpropertygroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJJT8VbDS3XIYRyQ3BbcZfNw4",
+    "name": "Seguin Property Management LLC",
+    "address": "1498 E Court St suite 104, Seguin, TX 78155, USA",
+    "rating": 3,
+    "review_count": 6,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 303-7111",
+    "website": "https://centdd.sitemanager.rentmanager.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJG7Zlyhi4XIYR4sm2iSEtmnY",
+    "name": "Vantage Real Estate Group, LLC",
+    "address": "419 N King St #2, Seguin, TX 78155, USA",
+    "rating": 4.3,
+    "review_count": 28,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 303-1948",
+    "website": "http://www.vantagerealestategroup.net",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ58vIivW5XIYRK5WGHiv3-jI",
+    "name": "The Caldwell Seguin",
+    "address": "3101 Palm Spgs, Seguin, TX 78155, USA",
+    "rating": 5,
+    "review_count": 40,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 376-0446",
+    "website": "https://www.thecaldwellseguin.com/?utm_knock=g",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJeeeX2SW4XIYR5A_P_Aj_pRU",
+    "name": "RMR Commercial",
+    "address": "1420 N Austin St, Seguin, TX 78155, USA",
+    "rating": 5,
+    "review_count": 1,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 708-7710",
+    "website": "https://rmrteam.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJs-h1CAa3XIYR1n6wH2PC7pM",
+    "name": "Tarpon Blue Real Estate LLC",
+    "address": "105 S River St, Seguin, TX 78155, USA",
+    "rating": 4.7,
+    "review_count": 13,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 401-4123",
+    "website": "http://tarponbluerealestatetx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJs9nYDo-3XIYRFCcRmBnVvtM",
+    "name": "Chris Hampe Rentals",
+    "address": "1440 N King St, Seguin, TX 78155, USA",
+    "rating": 2,
+    "review_count": 20,
+    "types": [
+      "apartment_building",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 372-3461",
+    "website": "http://www.seguinfiberglassco.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ82ghzh64XIYRmf81SE51Ifw",
+    "name": "A Cut Above Realty",
+    "address": "109 E Gonzales St, Seguin, TX 78155, USA",
+    "rating": 4.4,
+    "review_count": 7,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 433-4646",
+    "website": "http://www.acutaboverealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ3dnXwui3XIYRN_XvJB10zD0",
+    "name": "TNT Properties Real Estate",
+    "address": "562 S State Hwy 123 Byp, Seguin, TX 78155, USA",
+    "rating": 1,
+    "review_count": 1,
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(979) 213-6603",
+    "website": "https://www.tnt-properties.com/management-services/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJWTJa7X65XIYR3MIC_kFzXDs",
+    "name": "SOUTH TEXAS REALTY, LLC",
+    "address": "516 N Austin St Suite 101, Seguin, TX 78155, USA",
+    "rating": 5,
+    "review_count": 1,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 272-0000",
+    "website": "https://www.southtexasrealtyllc.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJsx14a-65XIYRmYHLEUbyb-o",
+    "name": "True Choice Realty",
+    "address": "107 S River St Suite G, Seguin, TX 78155, USA",
+    "rating": 5,
+    "review_count": 13,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 402-5238",
+    "website": "http://www.truechoicerealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJzVT350CSXIYRpBjvenmkhxk",
+    "name": "Sterling Group Property Management",
+    "address": "201 Rawe Ave, Cibolo, TX 78108, USA",
+    "rating": 1,
+    "review_count": 2,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(210) 249-0182",
+    "website": "http://sterlinggrouppropertymanagement.com/about-us/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJpy8D_AtgXIYReyxQVQpMXu0",
+    "name": "PMI Birdy Properties, CRMC",
+    "address": "18830 Stone Oak Pkwy, San Antonio, TX 78258, USA",
+    "rating": 4.6,
+    "review_count": 2303,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(210) 524-9400",
+    "website": "https://www.birdy.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJHzTAbhe4XIYR6j67JWOzHmA",
+    "name": "Dawson & Associates Realty",
+    "address": "603 W Court St, Seguin, TX 78155, USA",
+    "rating": 3.4,
+    "review_count": 10,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(830) 372-4663",
+    "website": "http://www.duleydawson.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJO-1OR0eSXIYROfuFQ8x5yy4",
+    "name": "Simmonds Real Estate Inc.",
+    "address": "17148 I-35 N, Schertz, TX 78154, USA",
+    "rating": 4.8,
+    "review_count": 345,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(210) 651-9300",
+    "website": "http://www.saleases.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJfY5qlPVgXIYRbMuOPHYKftg",
+    "name": "Hendricks Property Management",
+    "address": "2227 Lockhill Selma Rd, San Antonio, TX 78230, USA",
+    "rating": 4.5,
+    "review_count": 377,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "property management company",
+    "phone": "(210) 344-3463",
+    "website": "http://www.sarents.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJE2-2OSC5XIYRb3-YAnnVdVw",
+    "name": "Pecan Grove",
+    "address": "1231 W Court St, Seguin, TX 78155, USA",
+    "rating": 4.4,
+    "review_count": 76,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "residential property management",
+    "phone": "(830) 433-7300",
+    "website": "https://www.pecangroveapts.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJaQoIvkW4XIYRiBZ3q2hKCWs",
+    "name": "Stone Ranch Townhomes",
+    "address": "1360 C H Matthies Jr, Seguin, TX 78155, USA",
+    "rating": 3.7,
+    "review_count": 59,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "residential property management",
+    "phone": "(830) 379-9712",
+    "website": "https://www.stoneranchtownhomes.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJObQ3EEa5XIYRH6rQEOxRn7o",
+    "name": "The Lofts Seguin",
+    "address": "205 E Court St, Seguin, TX 78155, USA",
+    "rating": 3.7,
+    "review_count": 17,
+    "types": [
+      "travel_agency",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "residential property management",
+    "phone": "(512) 422-7596",
+    "website": "https://theloftsseguin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJTWGNQIm3XIYR76BbQJd5Gi0",
+    "name": "Seguin Rental Inc",
+    "address": "903 E Kingsbury St, Seguin, TX 78155, USA",
+    "rating": 4.5,
+    "review_count": 51,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "residential property management",
+    "phone": "(830) 379-3500",
+    "website": "http://seguinrental.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJveirw3S5XIYRns5XQ4osu9U",
+    "name": "Bloom Realty | Krista Moreno, BROKER",
+    "address": "226 Sunbelt Loop W, Seguin, TX 78155, USA",
+    "rating": 5,
+    "review_count": 12,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "residential property management",
+    "phone": "(830) 305-5248",
+    "website": "http://www.bloomrealtytx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJZ0Jmtua3XIYR8fgXMnz6ndw",
+    "name": "Oak Hollow Apartments",
+    "address": "1439 Barnes Dr, Seguin, TX 78155, USA",
+    "rating": 4,
+    "review_count": 309,
+    "types": [
+      "apartment_complex",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "residential property management",
+    "phone": "(830) 563-4766",
+    "website": "https://www.oakhollowliving.com/?utm_knock=g",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJzYNfN-q3XIYRb_jag48rmrc",
+    "name": "CENTURY 21 Integra",
+    "address": "1498 E Court St, Seguin, TX 78155, USA",
+    "rating": 4.2,
+    "review_count": 25,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "residential property management",
+    "phone": "(830) 379-7111",
+    "website": "http://century21thehills.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJDX0U09S-XIYREjUP643-z8c",
+    "name": "Kendra Wray Team, Realtor",
+    "address": "8610 FM725, McQueeney, TX 78123, USA",
+    "rating": 4.9,
+    "review_count": 42,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "commercial property management",
+    "phone": "(210) 339-4663",
+    "website": "http://www.kendrawray.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJkb4tyV7JXIYR-oUyDQWPFPw",
+    "name": "Veteran Relocation Team Brokered by eXp Realty, LLC",
+    "address": "1024 Polmont Ct, Seguin, TX 78155, USA",
+    "rating": 4.7,
+    "review_count": 15,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "commercial property management",
+    "phone": "(979) 422-1587",
+    "website": "https://jameslrichter.exprealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJb_XF-U9iXIYRymAfGsvaG60",
+    "name": "MHN Property Management",
+    "address": "7300 Blanco Rd STE 202, San Antonio, TX 78216, USA",
+    "rating": 4.4,
+    "review_count": 425,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "commercial property management",
+    "phone": "(210) 402-9696",
+    "website": "https://www.mhnproperties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJycuc-1i5XIYRdacHFYpzU8U",
+    "name": "BRAVA Realty",
+    "address": "108 E Court St, Seguin, TX 78155, USA",
+    "rating": 5,
+    "review_count": 1,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "commercial property management",
+    "phone": "(830) 660-7954",
+    "website": "http://www.brava-realty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJAz6Ukfi5XIYRtbtLZvfNy_o",
+    "name": "The Aumont Apartments and Offices",
+    "address": "301 N Austin St, Seguin, TX 78155, USA",
+    "rating": 3.6,
+    "review_count": 5,
+    "types": [
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "apartment property management",
+    "phone": "(830) 299-3856",
+    "website": "http://1916barandbistro.com/?utm_source=gmb&utm_medium=referral",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJeW3IQu23XIYRxL8CyhR_0J0",
+    "name": "Summers Bend",
+    "address": "1230 E Walnut St, Seguin, TX 78155, USA",
+    "rating": 4.4,
+    "review_count": 91,
+    "types": [
+      "apartment_building",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "apartment property management",
+    "phone": "(830) 372-2290",
+    "website": "https://www.summersbend.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-e-mr225XIYRdg_J11K6YRs",
+    "name": "The Virginia",
+    "address": "3501 N Austin St, Seguin, TX 78155, USA",
+    "rating": 4.9,
+    "review_count": 32,
+    "types": [
+      "condominium_complex",
+      "apartment_building",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "apartment property management",
+    "phone": "(844) 591-1087",
+    "website": "https://www.thevirginiaseguin.com/?utm_source=GMB&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ760yf3m3XIYRFhO29lddnXU",
+    "name": "Middletowne Apartments",
+    "address": "1111 N Hwy 123 Bypass, Seguin, TX 78155, USA",
+    "rating": 4.5,
+    "review_count": 71,
+    "types": [
+      "apartment_complex",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "apartment property management",
+    "phone": "(830) 379-8843",
+    "website": "https://middletowneapts.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJVVVVlY65XIYR_GXHSda4qw4",
+    "name": "The Summit",
+    "address": "Huber Rd, Seguin, TX 78155, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "HOA management company",
+    "phone": null,
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJb2ITvRqKXIYRAEe2KYiUxFE",
+    "name": "Spectrum Association Management",
+    "address": "17319 San Pedro Ave #318, San Antonio, TX 78232, USA",
+    "rating": 4.3,
+    "review_count": 1992,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "HOA management company",
+    "phone": "(210) 494-0659",
+    "website": "https://spectrumam.com/texas/san-antonio-hoa-management/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ05YxewC9XIYRDBJaemqfWQo",
+    "name": "Lowe Commerical Group",
+    "address": "130 S Seguin Ave, New Braunfels, TX 78130, USA",
+    "rating": null,
+    "review_count": 0,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "HOA management company",
+    "phone": null,
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJA7GGnOy3XIYRUMQaSaVab3M",
+    "name": "Walnut Grove",
+    "address": "1400 E Walnut St, Seguin, TX 78155, USA",
+    "rating": 4.2,
+    "review_count": 88,
+    "types": [
+      "apartment_complex",
+      "apartment_building",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Seguin",
+    "query_source": "multifamily property management",
+    "phone": "(866) 722-7021",
+    "website": "https://www.walnutgroveseguin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJfzooyPPRRIYRfEwjCEpT3sE",
+    "name": "Evernest Property Management Austin",
+    "address": "555 Round Rock W Dr Suite 206, Round Rock, TX 78681, USA",
+    "rating": 4.1,
+    "review_count": 192,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(737) 286-8450",
+    "website": "https://www.austin-property.management/austin-homes-for-rent",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJN6rUEVvQRIYRR-kItxNoyXc",
+    "name": "Ambassador Property Management",
+    "address": "1000 Heritage Center Cir, Round Rock, TX 78664, USA",
+    "rating": 3.7,
+    "review_count": 97,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 351-7800",
+    "website": "http://www.ambassadorpropertyaustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJO4zxpi7KRIYRlQr01W14g6U",
+    "name": "Northpoint Property Management",
+    "address": "1 Chisholm Trail Rd Suite 454, Round Rock, TX 78681, USA",
+    "rating": 4.6,
+    "review_count": 156,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(888) 655-3488",
+    "website": "https://www.northpointam.com/property-management",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-cRbyILRRIYROI8kyK50TEQ",
+    "name": "The Property Management Company",
+    "address": "1101 S Industrial Blvd, Round Rock, TX 78681, USA",
+    "rating": 1.9,
+    "review_count": 13,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 255-7575",
+    "website": "http://www.propmngt.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJX3E-YorRRIYR-cDvRqHlU5I",
+    "name": "PMP Management - Austin, TX",
+    "address": "551 S I-35 Frontage Rd Suite 150, Round Rock, TX 78664, USA",
+    "rating": 4.7,
+    "review_count": 155,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 381-2919",
+    "website": "https://pmpmanage.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ_9Zbq8TRRIYRbIFNNt8npfU",
+    "name": "Rental Success",
+    "address": "551 I-35 #300, Round Rock, TX 78664, USA",
+    "rating": 4.6,
+    "review_count": 77,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(800) 471-3330",
+    "website": "https://www.rentalsuccess.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJb15jW_zXRIYRs22ClAYaVwg",
+    "name": "RELY Property Management",
+    "address": "723 W University Ave #277, Georgetown, TX 78626, USA",
+    "rating": 4.8,
+    "review_count": 115,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 938-8488",
+    "website": "http://www.relypm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJL8vaRcjPRIYRiIMyHC4xxPA",
+    "name": "512 Society Property Management",
+    "address": "1 Chisholm Trail Rd Suite 450, Round Rock, TX 78681, USA",
+    "rating": 3.8,
+    "review_count": 90,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 990-3551",
+    "website": "https://www.512-society.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJPSzqu6nRRIYR6_IQg5PWUqI",
+    "name": "Real Property Management Longhorn",
+    "address": "1000 Heritage Center Cir Suite #105, Round Rock, TX 78664, USA",
+    "rating": 3.3,
+    "review_count": 22,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 580-3099",
+    "website": "https://www.rpmlonghorn.com/?cid=LSTL_RPM000203&utm_source=gmb&utm_campaign=local&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJaYlmUW24MqURIgI_e0f5yL8",
+    "name": "Classic Property Management",
+    "address": "2251 Double Creek Dr Suite 202, Round Rock, TX 78664, USA",
+    "rating": 4.1,
+    "review_count": 13,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 766-2117",
+    "website": "https://myclassicproperty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJaeWNqPrRRIYR8bNuDx_2WLw",
+    "name": "Guerin Property Services",
+    "address": "1311 Chisholm Trail Rd Suite 403-404, Round Rock, TX 78681, USA",
+    "rating": 5,
+    "review_count": 2,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 296-2158",
+    "website": "https://guerinpropertyservices.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJfZnX2e3QRIYR3QCYDP0q40I",
+    "name": "ROCK Properties Realty",
+    "address": "3010 E Old Settlers Blvd, Round Rock, TX 78665, USA",
+    "rating": 4.8,
+    "review_count": 22,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 850-4510",
+    "website": "https://www.rockproperties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJZWrGerMtW4YRJqSPMRXSTNk",
+    "name": "Trinity Texas Property Management",
+    "address": "2251 S Bagdad Rd Building 1, Unit 102, Cedar Park, TX 78613, USA",
+    "rating": 4.3,
+    "review_count": 286,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 796-3704",
+    "website": "https://trinitytxproperties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ3b2uRDkqRYYRc3X2tXRtnQE",
+    "name": "Mars Hill Property Management - Texas",
+    "address": "115 Village Park Dr, Georgetown, TX 78628, USA",
+    "rating": 4.8,
+    "review_count": 338,
+    "types": [
+      "travel_agency",
+      "real_estate_agency",
+      "consultant",
+      "finance",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "property management company",
+    "phone": "(512) 942-0024",
+    "website": "http://www.marshillpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJX4LipS_JRIYRUxmUfuHvVYg",
+    "name": "Bigham & Associates, LLC",
+    "address": "149 Struss dr, Georgetown, TX 78626, USA",
+    "rating": 4.6,
+    "review_count": 58,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "residential property management",
+    "phone": "(512) 339-8112",
+    "website": "https://bighamassociates.com/georgetown-property-management/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJVRKNl-zRRIYRDVyDuOwt5zU",
+    "name": "BRINEGAR PROPERTIES",
+    "address": "401 W Anderson Ave, Round Rock, TX 78664, USA",
+    "rating": 5,
+    "review_count": 2,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "commercial property management",
+    "phone": "(512) 940-0188",
+    "website": "http://512texas.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJAS-87wbSRIYRamp3upQt-yc",
+    "name": "TRE Realty - Round Rock",
+    "address": "409 E Austin Ave, Round Rock, TX 78664, USA",
+    "rating": 4.9,
+    "review_count": 274,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "commercial property management",
+    "phone": "(512) 870-8184",
+    "website": "https://www.teifkerealestate.com/round-rock-realtor/?utm_source=GMB&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ8_tSWo7RRIYRT0aNRS3D24A",
+    "name": "DQCM",
+    "address": "1000 N Interstate Hwy 35, Round Rock, TX 78681, USA",
+    "rating": 3.9,
+    "review_count": 7,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "commercial property management",
+    "phone": "(512) 255-5700",
+    "website": "http://quickmgmt.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJG4qXfqC1RIYRzlFsYuAlumg",
+    "name": "RentWerx Property Management Austin",
+    "address": "14205 N Mopac Expy #500, Austin, TX 78728, USA",
+    "rating": 4.3,
+    "review_count": 50,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "commercial property management",
+    "phone": "(512) 425-4013",
+    "website": "https://www.rentwerx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJmc9kWNLRRIYRgmkTPoRE2L8",
+    "name": "YardHomes Meadow Lake",
+    "address": "3350 College Park Dr, Round Rock, TX 78665, USA",
+    "rating": 4.8,
+    "review_count": 80,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "apartment property management",
+    "phone": "(737) 317-7762",
+    "website": "https://www.yardhomesmeadowlake.com/?utm_knock=gmb",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJdaMe6_7RRIYRIh1c1ur_Kak",
+    "name": "Rock Springs Duplexes",
+    "address": "1338 Christopher Ave, Round Rock, TX 78681, USA",
+    "rating": 3.9,
+    "review_count": 138,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "apartment property management",
+    "phone": "(737) 757-7870",
+    "website": "https://rockspringsduplexes.com/?switch_cls[id]=39050",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJjW5khLLRRIYRJKexbYpshHk",
+    "name": "MAA Round Rock",
+    "address": "1800 Plateau Vista Blvd, Round Rock, TX 78664, USA",
+    "rating": 4.5,
+    "review_count": 347,
+    "types": [
+      "apartment_complex",
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "apartment property management",
+    "phone": "(512) 488-9424",
+    "website": "https://www.maac.com/texas/austin/maa-round-rock/?utm_medium=local%20listing&utm_source=google&utm_campaign=gmb&utm_content=website",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJS_GLVOHRRIYRnN5UwIVoHD0",
+    "name": "Ridge Hill Investments Inc.",
+    "address": "405 Old W Dr, Round Rock, TX 78681, USA",
+    "rating": 4.2,
+    "review_count": 12,
+    "types": [
+      "storage",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "apartment property management",
+    "phone": "(512) 310-8830",
+    "website": "http://www.ridgehillinvestments.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJr480i47RRIYR6j8xR49mYtI",
+    "name": "Scowden Properties",
+    "address": "10 Chisholm Trail Rd, Round Rock, TX 78681, USA",
+    "rating": 2.2,
+    "review_count": 6,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "apartment property management",
+    "phone": "(512) 255-6181",
+    "website": "http://scowdenproperties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ73lrSMrRRIYRG23mRnYp3Fs",
+    "name": "The Management Trust",
+    "address": "1 Chisholm Trail Rd Suite Suite #450, Round Rock, TX 78681, USA",
+    "rating": 3.2,
+    "review_count": 22,
+    "types": [
+      "association_or_organization",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "HOA management company",
+    "phone": "(512) 234-3320",
+    "website": "http://www.managementtrust.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJESBMrwXLRIYRX-pRMAyOBIE",
+    "name": "Spectrum Association Management",
+    "address": "4411 I 35 N Frontage Rd Ste 105, Georgetown, TX 78626, USA",
+    "rating": 4.4,
+    "review_count": 314,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "HOA management company",
+    "phone": "(512) 834-3900",
+    "website": "https://spectrumam.com/texas/austin-hoa-management/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJX5qTYD3RRIYR6Hr_cLON45w",
+    "name": "On Q Property Management",
+    "address": "2631 Gattis School Rd bldg 1 suite 100, Round Rock, TX 78664, USA",
+    "rating": 5,
+    "review_count": 20,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "HOA management company",
+    "phone": "(512) 778-0025",
+    "website": "https://www.onqpm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJrXAJZCTLRIYRk4mkj4MvLQg",
+    "name": "Marka Property Management",
+    "address": "306 N Lampasas St, Round Rock, TX 78664, USA",
+    "rating": 5,
+    "review_count": 2,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "HOA management company",
+    "phone": null,
+    "website": "https://www.markapm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ560r-HrTRIYRXfvadRBD0ek",
+    "name": "Trusted Property Management",
+    "address": "4102 Dalton Dr, Cedar Park, TX 78613, USA",
+    "rating": 4.1,
+    "review_count": 49,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "multifamily property management",
+    "phone": "(512) 537-0303",
+    "website": "http://www.trustedrealtyaustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJWUJrO-HRRIYR5eIbrc5RHHY",
+    "name": "Realty Texas",
+    "address": "2000 S I-35 Frontage Rd Suite P, Round Rock, TX 78681, USA",
+    "rating": 4.9,
+    "review_count": 554,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Round Rock",
+    "query_source": "real estate property management",
+    "phone": "(512) 476-5348",
+    "website": "http://www.realtytexas.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJN8buMMczW4YRaNH8QmZ_4Ew",
+    "name": "Prime Properties - Cedar Park",
+    "address": "13785 Research Blvd Suite 125, Austin, TX 78750, USA",
+    "rating": 5,
+    "review_count": 40,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "property management company",
+    "phone": null,
+    "website": "https://www.austinpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJs-OwRpwtW4YR6r6yf77_5uo",
+    "name": "LASA Property Management",
+    "address": "2251 S Bagdad Rd Ste 301, Cedar Park, TX 78613, USA",
+    "rating": 5,
+    "review_count": 42,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "property management company",
+    "phone": "(512) 234-2519",
+    "website": "https://www.lasapropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ70pp62MsW4YRpZf-nzIOq0o",
+    "name": "360 Properties, LLC",
+    "address": "201 S Lakeline Blvd Ste 804, Cedar Park, TX 78613, USA",
+    "rating": 4.5,
+    "review_count": 58,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "property management company",
+    "phone": "(512) 740-8082",
+    "website": "http://www.360propertiesllc.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJBylvdLcyW4YRNChEhtgwwRo",
+    "name": "Ace Properties",
+    "address": "P.O. Box 996, Cedar Park, TX 78630, USA",
+    "rating": 4.3,
+    "review_count": 8,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "property management company",
+    "phone": "(512) 487-2846",
+    "website": "http://www.acemyproperties.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJY2CVP-AsW4YRkw4ZTJNB9JU",
+    "name": "Oak River Property Management, LLC",
+    "address": "1464 E Whitestone Blvd suite 101, Cedar Park, TX 78613, USA",
+    "rating": 5,
+    "review_count": 1,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "property management company",
+    "phone": "(866) 857-3430",
+    "website": "http://www.oakriverpm.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJU-1yQ1ItW4YRd-fZAzbV05M",
+    "name": "THE TEXAS PROPERTY MANAGER",
+    "address": "13740 Research Blvd O3, Austin, TX 78750, USA",
+    "rating": 4.3,
+    "review_count": 35,
+    "types": [
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "property management company",
+    "phone": "(512) 337-9396",
+    "website": "https://www.pm512.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ84bv6tS18SkRWFll-tGEOVc",
+    "name": "Andruk Property Management LLC",
+    "address": "12885 US-183, Austin, TX 78750, USA",
+    "rating": 4.9,
+    "review_count": 100,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "residential property management",
+    "phone": "(512) 298-3818",
+    "website": "http://andrukpropertymanagement.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ8Z2jMOTKRIYRSSAfkdE61CA",
+    "name": "ESG Realty Advisors",
+    "address": "17503 E Darleen Dr, Leander, TX 78641, USA",
+    "rating": 5,
+    "review_count": 3,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "commercial property management",
+    "phone": "(512) 750-2523",
+    "website": "http://www.esgrealty.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJs76qP0LSRIYRe2KNEctaqac",
+    "name": "Hecht Real Estate Group",
+    "address": "930 S Bell Blvd #404, Cedar Park, TX 78613, USA",
+    "rating": 4.6,
+    "review_count": 293,
+    "types": [
+      "real_estate_agency",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "commercial property management",
+    "phone": "(512) 310-8313",
+    "website": "https://www.hrgaustin.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJNe5KAvAtW4YRcT2IScD7SHg",
+    "name": "Amplify Property Group LLC",
+    "address": "1320 Arrow Point Dr UNIT 501, Cedar Park, TX 78613, USA",
+    "rating": 5,
+    "review_count": 20,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "consultant",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "commercial property management",
+    "phone": "(737) 290-0923",
+    "website": "https://www.amplifypropertygrouptx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJU1vwvpwtW4YRRps0bq3TNWo",
+    "name": "TriLitco Real Estate | Austin",
+    "address": "715 Discovery Blvd Suite 311-B, Cedar Park, TX 78613, USA",
+    "rating": 4.6,
+    "review_count": 24,
+    "types": [
+      "real_estate_agency",
+      "finance",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "commercial property management",
+    "phone": "(512) 270-0489",
+    "website": "http://www.trilitco.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJfV5I3-w3W4YREknQx-f4iKs",
+    "name": "Real Property Management Capital City",
+    "address": "12600 Hill Country Blvd Ste R-275, Office 224, Bee Cave, TX 78738, USA",
+    "rating": 5,
+    "review_count": 11,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "commercial property management",
+    "phone": "(512) 572-6799",
+    "website": "https://www.rpmcapitalcity.com/?cid=LSTL_RPM000203&utm_source=gmb&utm_campaign=local&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJ-avRijwsW4YRMDcZDbK4oMQ",
+    "name": "Synterra Property Management",
+    "address": "2603 Tumbling River Dr, Leander, TX 78641, USA",
+    "rating": 1.5,
+    "review_count": 2,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "commercial property management",
+    "phone": "(512) 801-5818",
+    "website": "http://www.synterragroup.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJvVEiZadNW4YRIIQf_xQU1to",
+    "name": "Austin Apartment Guy",
+    "address": "2208 Amy Lynn Ln, Cedar Park, TX 78613, USA",
+    "rating": 5,
+    "review_count": 43,
+    "types": [
+      "real_estate_agency",
+      "consultant",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "apartment property management",
+    "phone": "(512) 940-5741",
+    "website": "http://www.austinapartmentguy.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJtwVLRxMtW4YR-ITpfWHRa8w",
+    "name": "Cedar Park Townhomes",
+    "address": "400 E Cypress Creek Rd, Cedar Park, TX 78613, USA",
+    "rating": 3.6,
+    "review_count": 157,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "apartment property management",
+    "phone": "(512) 401-2881",
+    "website": "http://cedarpark-townhomes.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJbf4dmNstW4YRBctok_JRs-Y",
+    "name": "Quest",
+    "address": "910 Quest Pkwy, Cedar Park, TX 78613, USA",
+    "rating": 4.5,
+    "review_count": 185,
+    "types": [
+      "real_estate_agency",
+      "apartment_complex",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "apartment property management",
+    "phone": "(737) 276-0432",
+    "website": "https://www.questapts.com/?funnelleasing=onlinelisting&utm_source=gmb&utm_medium=organic",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJXexhUZPRRIYRHl-PQTw5GnE",
+    "name": "Connect Community Management, LLC",
+    "address": "201 S Lakeline Blvd Ste 502, Cedar Park, TX 78613, USA",
+    "rating": 2.6,
+    "review_count": 17,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "HOA management company",
+    "phone": "(512) 900-1788",
+    "website": "http://www.connectmanage.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJe7Jv2mwtW4YRTaOjMNAwb7I",
+    "name": "Preferred Association Management Co",
+    "address": "1101 Arrow Point Dr #101, Cedar Park, TX 78613, USA",
+    "rating": 1,
+    "review_count": 3,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "HOA management company",
+    "phone": "(512) 918-8100",
+    "website": "http://www.pamcotx.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJO8w0Es4yW4YRZRxRbZReOWg",
+    "name": "MBM Property Management, LLC",
+    "address": "10824 E Crystal Falls Pkwy #301B, Leander, TX 78641, USA",
+    "rating": 3.8,
+    "review_count": 17,
+    "types": [
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "HOA management company",
+    "phone": "(512) 506-8318",
+    "website": "http://mbmpropertymanagementllc.com/",
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJJ2rGaAjLRIYREdOqYAw9Shg",
+    "name": "Keystone Developers And Property Management",
+    "address": "930 S Bell Blvd STE 105, Cedar Park, TX 78613, USA",
+    "rating": 5,
+    "review_count": 2,
+    "types": [
+      "general_contractor",
+      "service",
+      "point_of_interest",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "HOA management company",
+    "phone": "(512) 369-3939",
+    "website": null,
+    "details_fetched": true
+  },
+  {
+    "place_id": "ChIJBwtp-v0tW4YRs5xnOHcfDos",
+    "name": "Ramendu Property Management(RPM)",
+    "address": "1640 Highland Falls Dr Suite 301, Leander, TX 78641, USA",
+    "rating": 4.3,
+    "review_count": 98,
+    "types": [
+      "real_estate_agency",
+      "point_of_interest",
+      "service",
+      "establishment"
+    ],
+    "market": "Cedar Park",
+    "query_source": "real estate property management",
+    "phone": "(512) 865-4019",
+    "website": "http://www.explorerpm.com/",
+    "details_fetched": true
+  }
+]
